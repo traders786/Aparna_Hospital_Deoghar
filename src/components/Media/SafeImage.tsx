@@ -25,7 +25,7 @@ export const SafeImage: React.FC<SafeImageProps> = ({
       <div
         role="img"
         aria-label={alt}
-        className="w-full h-full flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#FEF7F7] via-[#E5F0FC] to-[#D4E6FA] text-[#C41E2E] p-6 text-center"
+        className="w-full h-full flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#FEF7F7] via-[#FDE8EA] to-[#FAD5D9] text-[#C41E2E] p-6 text-center"
       >
         <Activity className="w-8 h-8 opacity-80" aria-hidden="true" />
         <span className="text-xs font-semibold text-[#2B2A2E] max-w-[220px]">{alt}</span>
