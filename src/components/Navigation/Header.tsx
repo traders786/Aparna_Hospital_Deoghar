@@ -268,7 +268,7 @@ export const Header: React.FC = () => {
       aria-label="Aparna Multi Speciality Hospital Homepage"
     >
       <img
-        src="/images/aparna-logo.png"
+        src={`${import.meta.env.BASE_URL}images/aparna-logo.png`}
         alt="Aparna Multi Speciality Hospital, Deoghar"
         className="h-10 sm:h-11 w-auto object-contain"
       />

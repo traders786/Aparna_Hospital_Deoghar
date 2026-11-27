@@ -172,7 +172,7 @@ export const HomePage: React.FC = () => {
               poster={CLINIC_IMAGES.heroClinic}
               className="w-full h-full object-cover object-center"
             >
-              <source src="/videos/stavya-video.mp4" type="video/mp4" />
+              <source src={`${import.meta.env.BASE_URL}videos/stavya-video.mp4`} type="video/mp4" />
             </video>
             <div
               className="hidden md:block absolute inset-0"
@@ -287,7 +287,7 @@ export const HomePage: React.FC = () => {
                         </span>
                         <div className="pl-3 border-l border-[#E2D6D7] shrink-0 flex items-center">
                           <img
-                            src="/images/aparna-logo.png"
+                            src={`${import.meta.env.BASE_URL}images/aparna-logo.png`}
                             alt="Aparna Multi Speciality Hospital"
                             className="h-7 w-auto object-contain"
                           />

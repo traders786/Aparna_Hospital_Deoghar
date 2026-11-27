@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: process.env.GITHUB_PAGES === 'true' ? '/Aparna_Hospital_Deoghar/' : '/',
     plugins: [
       react(),
       tailwindcss(),

@@ -95,7 +95,7 @@ export const Footer: React.FC = () => {
               <div className="mb-5">
                 <Link to="/" className="inline-flex items-center">
                   <img
-                    src="/images/aparna-logo.png"
+                    src={`${import.meta.env.BASE_URL}images/aparna-logo.png`}
                     alt="Aparna Multi Speciality Hospital, Deoghar"
                     className="h-11 sm:h-12 w-auto object-contain"
                   />

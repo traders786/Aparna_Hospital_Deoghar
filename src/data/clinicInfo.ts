@@ -58,14 +58,16 @@ export const CLINIC_INFO = {
   },
 };
 
+const BASE = import.meta.env.BASE_URL;
+
 export const CLINIC_IMAGES = {
-  heroClinic: '/src/assets/images/hero_spine_clinic_1794931045284.jpg',
-  surgicalSuite: '/src/assets/images/surgical_robotics_suite_1794931045722.jpg',
-  diagnosticMri: '/src/assets/images/spine_diagnostic_mri_1794931045487.jpg',
-  physiotherapyRehab: '/src/assets/images/physiotherapy_rehab_1794931046089.jpg',
-  doctorPortrait: '/src/assets/images/doctor_team_portrait_1794931046293.jpg',
-  heritageHealing: '/images/babadham-mandir-deoghar.jpg',
-  surgeonMale: '/images/dr-vijay-kumar.jpg',
-  specialistFemale: '/images/dr-bina-kumari.jpg',
-  journeyBg: '/src/assets/images/spine_patient_journey_bg_1794933434675.jpg',
+  heroClinic: `${BASE}src/assets/images/hero_spine_clinic_1794931045284.jpg`,
+  surgicalSuite: `${BASE}src/assets/images/surgical_robotics_suite_1794931045722.jpg`,
+  diagnosticMri: `${BASE}src/assets/images/spine_diagnostic_mri_1794931045487.jpg`,
+  physiotherapyRehab: `${BASE}src/assets/images/physiotherapy_rehab_1794931046089.jpg`,
+  doctorPortrait: `${BASE}src/assets/images/doctor_team_portrait_1794931046293.jpg`,
+  heritageHealing: `${BASE}images/babadham-mandir-deoghar.jpg`,
+  surgeonMale: `${BASE}images/dr-vijay-kumar.jpg`,
+  specialistFemale: `${BASE}images/dr-bina-kumari.jpg`,
+  journeyBg: `${BASE}src/assets/images/spine_patient_journey_bg_1794933434675.jpg`,
 };
