@@ -590,7 +590,7 @@ export const HomePage: React.FC = () => {
                   <SafeImage
                     src={activeClinic.image}
                     alt={`${activeClinic.title} clinic pathway`}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                   />
                 </div>
 
@@ -782,7 +782,7 @@ export const HomePage: React.FC = () => {
                   <SafeImage
                     src={reel.image}
                     alt={reel.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                   />
                   <div
                     className="absolute inset-0 pointer-events-none"
@@ -1301,7 +1301,7 @@ export const HomePage: React.FC = () => {
                     <SafeImage
                       src={featuredArticle.image}
                       alt={featuredArticle.title}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
                     />
                   </Link>
 
@@ -1355,7 +1355,7 @@ export const HomePage: React.FC = () => {
                     <SafeImage
                       src={post.image}
                       alt={post.title}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
                     />
                   </Link>
 

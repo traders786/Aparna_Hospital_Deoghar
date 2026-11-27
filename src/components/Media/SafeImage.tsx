@@ -33,6 +33,16 @@ export const SafeImage: React.FC<SafeImageProps> = ({
     );
   }
 
+  const portraitPositionClass = src.includes('dr-vijay-kumar')
+    ? 'object-[50%_35%]'
+    : src.includes('dr-bina-kumari')
+      ? 'object-[50%_8%]'
+      : '';
+
+  const resolvedClassName = portraitPositionClass
+    ? `${className.replace(/\bobject-(?:top|center|bottom|left|right)\b/g, '').trim()} ${portraitPositionClass}`
+    : className;
+
   return (
     <img
       src={src}
@@ -40,7 +50,7 @@ export const SafeImage: React.FC<SafeImageProps> = ({
       loading={eager ? 'eager' : 'lazy'}
       referrerPolicy="no-referrer"
       onError={() => setHasError(true)}
-      className={className}
+      className={resolvedClassName}
     />
   );
 };

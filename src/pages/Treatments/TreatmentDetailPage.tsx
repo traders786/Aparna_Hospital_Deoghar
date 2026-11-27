@@ -82,7 +82,7 @@ export const TreatmentDetailPage: React.FC<TreatmentDetailPageProps> = ({ forced
                 <SafeImage
                   src={treatment.image}
                   alt={treatment.title}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
             </div>

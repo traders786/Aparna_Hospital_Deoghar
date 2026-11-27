@@ -66,7 +66,7 @@ export const TreatmentsDirectoryPage: React.FC = () => {
                   <SafeImage
                     src={item.image}
                     alt={item.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                   />
                 </div>
                 <div className="p-6 flex flex-col flex-1">

@@ -98,7 +98,7 @@ export const BlogListPage: React.FC = () => {
                     <SafeImage
                       src={post.image}
                       alt={post.title}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                   </div>
                   <div className="p-6 sm:p-7 flex flex-col flex-1">
