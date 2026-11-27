@@ -144,8 +144,8 @@ export function ResponsiveCarousel<T>({
                 onClick={() => setCurrentIndex(idx)}
                 className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
                   currentIndex === idx
-                    ? 'w-8 bg-[#025EC1]'
-                    : 'w-2.5 bg-[#D1D8E0] hover:bg-[#0D6EFD]/60'
+                    ? 'w-8 bg-[#C41E2E]'
+                    : 'w-2.5 bg-[#E2D6D7] hover:bg-[#D92B3A]/60'
                 }`}
               />
             ))}
@@ -156,7 +156,7 @@ export function ResponsiveCarousel<T>({
               type="button"
               onClick={goPrev}
               aria-label={`Previous ${label}`}
-              className="w-11 h-11 rounded-full bg-white border border-black/10 text-[#213245] hover:bg-[#025EC1] hover:text-white hover:border-[#025EC1] flex items-center justify-center transition-colors duration-300 cursor-pointer shadow-xs"
+              className="w-11 h-11 rounded-full bg-white border border-black/10 text-[#2B2A2E] hover:bg-[#C41E2E] hover:text-white hover:border-[#C41E2E] flex items-center justify-center transition-colors duration-300 cursor-pointer shadow-xs"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -164,7 +164,7 @@ export function ResponsiveCarousel<T>({
               type="button"
               onClick={goNext}
               aria-label={`Next ${label}`}
-              className="w-11 h-11 rounded-full bg-white border border-black/10 text-[#213245] hover:bg-[#025EC1] hover:text-white hover:border-[#025EC1] flex items-center justify-center transition-colors duration-300 cursor-pointer shadow-xs"
+              className="w-11 h-11 rounded-full bg-white border border-black/10 text-[#2B2A2E] hover:bg-[#C41E2E] hover:text-white hover:border-[#C41E2E] flex items-center justify-center transition-colors duration-300 cursor-pointer shadow-xs"
             >
               <ChevronRight className="w-5 h-5" />
             </button>

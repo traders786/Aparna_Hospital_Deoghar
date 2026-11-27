@@ -257,14 +257,14 @@ export const Header: React.FC = () => {
     'Hello Aparna Multi Speciality Hospital, I would like to book an appointment.'
   )}`;
 
-  const headerPlacementClass = `sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-black/[0.08] transition-all duration-300 ${
-    isSticky ? 'shadow-[0_4px_20px_rgba(0,0,0,0.06)]' : ''
+  const headerPlacementClass = `sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-t-[3px] border-t-[#C41E2E] border-b border-b-black/[0.08] transition-all duration-300 ${
+    isSticky ? 'shadow-[0_4px_20px_rgba(43,42,46,0.08)]' : ''
   }`;
 
   const BrandLogo = (
     <Link
       to="/"
-      className="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#025EC1] rounded-md"
+      className="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C41E2E] rounded-md"
       aria-label="Aparna Multi Speciality Hospital Homepage"
     >
       <img
@@ -296,8 +296,8 @@ export const Header: React.FC = () => {
                       to={group.to}
                       className={`site-header-nav-link ${
                         active
-                          ? 'text-[#025EC1]'
-                          : 'text-[#213245] hover:text-[#025EC1]'
+                          ? 'text-[#C41E2E]'
+                          : 'text-[#2B2A2E] hover:text-[#C41E2E]'
                       }`}
                     >
                       {group.label}
@@ -324,13 +324,13 @@ export const Header: React.FC = () => {
                       onClick={() => setOpenDropdown(isOpen ? null : group.id)}
                       className={`site-header-nav-link cursor-pointer ${
                         active || isOpen
-                          ? 'text-[#025EC1]'
-                          : 'text-[#213245] hover:text-[#025EC1]'
+                          ? 'text-[#C41E2E]'
+                          : 'text-[#2B2A2E] hover:text-[#C41E2E]'
                       }`}
                     >
                       <span>{group.label}</span>
                       <ChevronDown
-                        className={`w-3.5 h-3.5 shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180 text-[#025EC1]' : ''}`}
+                        className={`w-3.5 h-3.5 shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180 text-[#C41E2E]' : ''}`}
                         aria-hidden="true"
                       />
                     </button>
@@ -351,8 +351,8 @@ export const Header: React.FC = () => {
                           className={({ isActive }) =>
                             `block px-5 py-2.5 text-[14.5px] font-semibold transition-all duration-200 whitespace-nowrap ${
                               isActive
-                                ? 'text-[#025EC1] bg-[#F5F9FE]'
-                                : 'text-[#213245] hover:text-[#025EC1] hover:pl-[26px]'
+                                ? 'text-[#C41E2E] bg-[#FEF7F7]'
+                                : 'text-[#2B2A2E] hover:text-[#C41E2E] hover:pl-[26px]'
                             }`
                           }
                         >
@@ -409,11 +409,11 @@ export const Header: React.FC = () => {
         }`}
       >
         <div
-          className="fixed inset-0 bg-[#213245]/45 backdrop-blur-md"
+          className="fixed inset-0 bg-[#2B2A2E]/45 backdrop-blur-md"
           onClick={() => setSearchOpen(false)}
         />
         <div
-          className={`relative z-10 w-full bg-[#025EC1] rounded-b-[24px] pt-20 pb-16 px-4 sm:px-6 transition-transform duration-500 ${
+          className={`relative z-10 w-full bg-[#C41E2E] rounded-b-[24px] pt-20 pb-16 px-4 sm:px-6 transition-transform duration-500 ${
             searchOpen ? 'translate-y-0' : '-translate-y-full'
           }`}
         >
@@ -437,12 +437,12 @@ export const Header: React.FC = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search doctors, sciatica, endoscopic surgery, standing MRI..."
-                className="w-full bg-white text-[#213245] placeholder:text-[#59616B] rounded-[10px] py-4 sm:py-5 pl-6 pr-16 text-base focus:outline-none shadow-lg"
+                className="w-full bg-white text-[#2B2A2E] placeholder:text-[#555459] rounded-[10px] py-4 sm:py-5 pl-6 pr-16 text-base focus:outline-none shadow-lg"
               />
               <button
                 type="submit"
                 aria-label="Submit search"
-                className="absolute right-0 top-1/2 -translate-y-1/2 w-14 h-full flex items-center justify-center text-[#025EC1] border-l border-[#D1D8E0] cursor-pointer"
+                className="absolute right-0 top-1/2 -translate-y-1/2 w-14 h-full flex items-center justify-center text-[#C41E2E] border-l border-[#E2D6D7] cursor-pointer"
               >
                 <Search className="w-5 h-5" />
               </button>
@@ -455,16 +455,16 @@ export const Header: React.FC = () => {
                     key={`${item.type}-${item.to}-${item.title}`}
                     to={item.to}
                     onClick={() => setSearchOpen(false)}
-                    className="flex items-center justify-between gap-4 px-5 py-3.5 hover:bg-[#F5F9FE] transition-colors"
+                    className="flex items-center justify-between gap-4 px-5 py-3.5 hover:bg-[#FEF7F7] transition-colors"
                   >
                     <div>
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#025EC1]">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#C41E2E]">
                         {item.type}
                       </span>
-                      <p className="text-[15px] font-bold text-[#213245]">{item.title}</p>
-                      <p className="text-xs text-[#59616B] line-clamp-1">{item.subtitle}</p>
+                      <p className="text-[15px] font-bold text-[#2B2A2E]">{item.title}</p>
+                      <p className="text-xs text-[#555459] line-clamp-1">{item.subtitle}</p>
                     </div>
-                    <ArrowRight className="w-4 h-4 text-[#025EC1] shrink-0" />
+                    <ArrowRight className="w-4 h-4 text-[#C41E2E] shrink-0" />
                   </Link>
                 ))}
               </div>
@@ -483,7 +483,7 @@ export const Header: React.FC = () => {
         }`}
       >
         <div
-          className="fixed inset-0 bg-[#213245]/45 backdrop-blur-sm"
+          className="fixed inset-0 bg-[#2B2A2E]/45 backdrop-blur-sm"
           onClick={() => setOffcanvasOpen(false)}
         />
         <aside
@@ -498,7 +498,7 @@ export const Header: React.FC = () => {
                 type="button"
                 onClick={() => setOffcanvasOpen(false)}
                 aria-label="Close drawer"
-                className="w-10 h-10 rounded-full border border-black/10 flex items-center justify-center text-[#213245] hover:bg-[#025EC1] hover:text-white transition-colors cursor-pointer"
+                className="w-10 h-10 rounded-full border border-black/10 flex items-center justify-center text-[#2B2A2E] hover:bg-[#C41E2E] hover:text-white transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -515,7 +515,7 @@ export const Header: React.FC = () => {
                       onClick={() => setOffcanvasOpen(false)}
                       className={({ isActive }) =>
                         `block py-3 px-2 border-b border-black/[0.06] text-[16px] font-semibold transition-all ${
-                          isActive ? 'text-[#025EC1]' : 'text-[#213245] hover:text-[#025EC1] hover:translate-x-1.5'
+                          isActive ? 'text-[#C41E2E]' : 'text-[#2B2A2E] hover:text-[#C41E2E] hover:translate-x-1.5'
                         }`
                       }
                     >
@@ -531,11 +531,11 @@ export const Header: React.FC = () => {
                       type="button"
                       aria-expanded={expanded}
                       onClick={() => setOffcanvasExpanded(expanded ? null : group.id)}
-                      className="w-full flex items-center justify-between py-3 px-2 text-[16px] font-semibold text-[#213245] hover:text-[#025EC1] transition-colors cursor-pointer"
+                      className="w-full flex items-center justify-between py-3 px-2 text-[16px] font-semibold text-[#2B2A2E] hover:text-[#C41E2E] transition-colors cursor-pointer"
                     >
                       <span>{group.label}</span>
                       <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-200 ${expanded ? 'rotate-180 text-[#025EC1]' : ''}`}
+                        className={`w-4 h-4 transition-transform duration-200 ${expanded ? 'rotate-180 text-[#C41E2E]' : ''}`}
                       />
                     </button>
                     {expanded && group.items && (
@@ -545,7 +545,7 @@ export const Header: React.FC = () => {
                             key={item.to}
                             to={item.to}
                             onClick={() => setOffcanvasOpen(false)}
-                            className="block py-2 text-sm font-medium text-[#59616B] hover:text-[#025EC1]"
+                            className="block py-2 text-sm font-medium text-[#555459] hover:text-[#C41E2E]"
                           >
                             {item.label}
                           </NavLink>
@@ -577,20 +577,20 @@ export const Header: React.FC = () => {
           </div>
 
           <div className="pt-6 border-t border-black/[0.08] space-y-4">
-            <h3 className="text-xs font-extrabold uppercase tracking-[1.5px] text-[#025EC1]">
+            <h3 className="text-xs font-extrabold uppercase tracking-[1.5px] text-[#C41E2E]">
               Centers &amp; Contact Information
             </h3>
-            <div className="space-y-3 text-sm text-[#59616B]">
+            <div className="space-y-3 text-sm text-[#555459]">
               {CLINIC_INFO.centers.map((center) => (
                 <div key={center.name} className="flex items-start gap-2.5">
-                  <MapPin className="w-4 h-4 text-[#025EC1] shrink-0 mt-1" />
+                  <MapPin className="w-4 h-4 text-[#C41E2E] shrink-0 mt-1" />
                   <div className="min-w-0">
-                    <p className="font-bold text-[#213245] leading-snug">{center.name}</p>
-                    <p className="text-xs text-[#59616B]">{center.address}</p>
-                    <p className="text-xs text-[#59616B] tabular-nums">{center.timings}</p>
+                    <p className="font-bold text-[#2B2A2E] leading-snug">{center.name}</p>
+                    <p className="text-xs text-[#555459]">{center.address}</p>
+                    <p className="text-xs text-[#555459] tabular-nums">{center.timings}</p>
                     <a
                       href={center.phoneHref}
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#025EC1] hover:underline tabular-nums mt-0.5"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#C41E2E] hover:underline tabular-nums mt-0.5"
                     >
                       <Phone className="w-3.5 h-3.5 shrink-0" />
                       <span>{center.phone}</span>
@@ -599,8 +599,8 @@ export const Header: React.FC = () => {
                 </div>
               ))}
               <p className="flex items-center gap-2.5 pt-1">
-                <Mail className="w-4 h-4 text-[#025EC1] shrink-0" />
-                <a href={`mailto:${CLINIC_INFO.email}`} className="hover:text-[#025EC1] font-semibold">
+                <Mail className="w-4 h-4 text-[#C41E2E] shrink-0" />
+                <a href={`mailto:${CLINIC_INFO.email}`} className="hover:text-[#C41E2E] font-semibold">
                   {CLINIC_INFO.email}
                 </a>
               </p>

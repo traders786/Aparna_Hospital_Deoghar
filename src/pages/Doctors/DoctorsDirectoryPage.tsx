@@ -46,7 +46,7 @@ export const DoctorsDirectoryPage: React.FC = () => {
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 mb-10 pb-6 border-b border-black/8">
             <div className="relative w-full lg:max-w-sm">
               <Search
-                className="w-4 h-4 text-[#59616B] absolute left-3.5 top-1/2 -translate-y-1/2"
+                className="w-4 h-4 text-[#555459] absolute left-3.5 top-1/2 -translate-y-1/2"
                 aria-hidden="true"
               />
               <input
@@ -55,7 +55,7 @@ export const DoctorsDirectoryPage: React.FC = () => {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search doctor, specialty or condition..."
                 aria-label="Search doctors"
-                className="w-full rounded-[50px] border border-[#D1D8E0] bg-white pl-10 pr-4 py-2.5 text-sm text-[#213245] focus:outline-none focus:border-[#025EC1]"
+                className="w-full rounded-[50px] border border-[#E2D6D7] bg-white pl-10 pr-4 py-2.5 text-sm text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
               />
             </div>
 
@@ -69,8 +69,8 @@ export const DoctorsDirectoryPage: React.FC = () => {
                   onClick={() => setSelectedDept(dept)}
                   className={`px-4 py-2 rounded-[50px] text-xs sm:text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
                     selectedDept === dept
-                      ? 'bg-[#025EC1] text-white'
-                      : 'bg-[#F5F9FE] text-[#213245] hover:bg-[#EAF2FD]'
+                      ? 'bg-[#C41E2E] text-white'
+                      : 'bg-[#FEF7F7] text-[#2B2A2E] hover:bg-[#EAF2FD]'
                   }`}
                 >
                   {dept}
@@ -80,9 +80,9 @@ export const DoctorsDirectoryPage: React.FC = () => {
           </div>
 
           {filteredDoctors.length === 0 ? (
-            <div className="rounded-[12px] bg-[#F5F9FE] p-10 text-center">
-              <p className="text-lg font-bold text-[#213245]">No matching specialists found</p>
-              <p className="mt-2 text-sm text-[#59616B]">
+            <div className="rounded-[12px] bg-[#FEF7F7] p-10 text-center">
+              <p className="text-lg font-bold text-[#2B2A2E]">No matching specialists found</p>
+              <p className="mt-2 text-sm text-[#555459]">
                 Try clearing your search term or selecting All Departments.
               </p>
               <button
@@ -91,7 +91,7 @@ export const DoctorsDirectoryPage: React.FC = () => {
                   setSearchQuery('');
                   setSelectedDept('All Departments');
                 }}
-                className="mt-4 text-sm font-bold text-[#025EC1] hover:underline cursor-pointer"
+                className="mt-4 text-sm font-bold text-[#C41E2E] hover:underline cursor-pointer"
               >
                 Reset filters
               </button>

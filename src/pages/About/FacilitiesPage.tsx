@@ -30,7 +30,7 @@ export const FacilitiesPage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {HOSPITAL_FACILITIES.map((facility) => (
               <article key={facility.title} className="card-surface overflow-hidden flex flex-col h-full">
-                <div className="aspect-[16/10] w-full overflow-hidden bg-[#F5F9FE]">
+                <div className="aspect-[16/10] w-full overflow-hidden bg-[#FEF7F7]">
                   <SafeImage
                     src={facility.image}
                     alt={facility.title}
@@ -39,7 +39,7 @@ export const FacilitiesPage: React.FC = () => {
                 </div>
                 <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between">
                   <div>
-                    <h2 className="text-xl font-bold text-[#213245]">{facility.title}</h2>
+                    <h2 className="text-xl font-bold text-[#2B2A2E]">{facility.title}</h2>
                     <p className="body-copy mt-3">{facility.detail}</p>
                   </div>
                 </div>
@@ -48,7 +48,7 @@ export const FacilitiesPage: React.FC = () => {
           </div>
 
           <div className="mt-14 text-center space-y-4">
-            <h3 className="text-2xl font-bold text-[#213245]">
+            <h3 className="text-2xl font-bold text-[#2B2A2E]">
               Experience Seamless Diagnostic-to-Recovery Care
             </h3>
             <div className="flex flex-wrap justify-center gap-4">

@@ -54,21 +54,21 @@ export const VisionMissionPage: React.FC = () => {
       <section className="py-16 lg:py-[100px] bg-white">
         <div className="site-container space-y-14">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/15 p-8">
-              <div className="w-12 h-12 rounded-[12px] bg-[#025EC1] text-white flex items-center justify-center mb-5">
+            <div className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/15 p-8">
+              <div className="w-12 h-12 rounded-[12px] bg-[#C41E2E] text-white flex items-center justify-center mb-5">
                 <Target className="w-6 h-6" aria-hidden="true" />
               </div>
-              <h2 className="text-2xl font-bold text-[#213245]">Our Vision</h2>
+              <h2 className="text-2xl font-bold text-[#2B2A2E]">Our Vision</h2>
               <p className="body-copy mt-3">
                 To be Deoghar’s most trusted multi-speciality hospital for Maternity, Obstetrics &amp; Gynaecology, General Surgery, and Laparoscopic Surgery—delivering modern healthcare with warmth and integrity.
               </p>
             </div>
 
-            <div className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/15 p-8">
-              <div className="w-12 h-12 rounded-[12px] bg-[#025EC1] text-white flex items-center justify-center mb-5">
+            <div className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/15 p-8">
+              <div className="w-12 h-12 rounded-[12px] bg-[#C41E2E] text-white flex items-center justify-center mb-5">
                 <Compass className="w-6 h-6" aria-hidden="true" />
               </div>
-              <h2 className="text-2xl font-bold text-[#213245]">Our Mission</h2>
+              <h2 className="text-2xl font-bold text-[#2B2A2E]">Our Mission</h2>
               <p className="body-copy mt-3">
                 To provide accessible, evidence-based medical and surgical care supported by our Modular OT, dedicated labour room, 24-hour in-house medicine, and feel-like-home inpatient services at an affordable cost.
               </p>
@@ -82,11 +82,11 @@ export const VisionMissionPage: React.FC = () => {
                 const Icon = val.icon;
                 return (
                   <div key={val.title} className="card-surface p-6">
-                    <div className="w-11 h-11 rounded-[12px] bg-[#F5F9FE] text-[#025EC1] flex items-center justify-center mb-4">
+                    <div className="w-11 h-11 rounded-[12px] bg-[#FEF7F7] text-[#C41E2E] flex items-center justify-center mb-4">
                       <Icon className="w-6 h-6" aria-hidden="true" />
                     </div>
-                    <h3 className="text-lg font-bold text-[#213245]">{val.title}</h3>
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#59616B]">
+                    <h3 className="text-lg font-bold text-[#2B2A2E]">{val.title}</h3>
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#555459]">
                       {val.description}
                     </p>
                   </div>

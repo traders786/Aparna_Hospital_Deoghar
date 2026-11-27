@@ -15,11 +15,19 @@ export const PageBanner: React.FC<PageBannerProps> = ({
   eyebrow,
 }) => {
   return (
-    <section className="navy-gradient text-white py-14 lg:py-20">
-      <div className="site-container">
+    <section className="navy-gradient relative overflow-hidden text-white py-14 lg:py-20 border-b-[3px] border-[#C41E2E]">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 -top-24 w-96 h-96 rounded-full border-[28px] border-white/[0.05]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-10 -top-10 w-64 h-64 rounded-full bg-[#C41E2E]/20 blur-3xl"
+      />
+      <div className="site-container relative z-10">
         <Breadcrumbs items={breadcrumbs} light />
         {eyebrow && (
-          <p className="text-sm font-semibold text-white/80 mb-2">{eyebrow}</p>
+          <p className="text-sm font-semibold text-[#FFD1D6] tracking-wide uppercase mb-2">{eyebrow}</p>
         )}
         <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-bold leading-tight tracking-tight text-white max-w-3xl text-balance">
           {title}

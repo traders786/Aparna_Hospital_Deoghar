@@ -46,13 +46,13 @@ export const BlogDetailPage: React.FC = () => {
         <div className="max-w-[960px] mx-auto px-4 sm:px-6 md:pl-[4.5rem] md:pr-[4rem] xl:px-8">
           <Link
             to="/blog"
-            className="inline-flex items-center gap-2 text-sm font-bold text-[#025EC1] hover:underline mb-8"
+            className="inline-flex items-center gap-2 text-sm font-bold text-[#C41E2E] hover:underline mb-8"
           >
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             <span>Back to Health Insights</span>
           </Link>
 
-          <div className="rounded-[12px] overflow-hidden aspect-[16/9] mb-10 shadow-[0_2px_12px_rgba(33,50,69,0.08)]">
+          <div className="rounded-[12px] overflow-hidden aspect-[16/9] mb-10 shadow-[0_2px_12px_rgba(43,42,46,0.08)]">
             <SafeImage
               src={article.image}
               alt={article.title}
@@ -60,21 +60,21 @@ export const BlogDetailPage: React.FC = () => {
             />
           </div>
 
-          <p className="text-lg font-semibold text-[#213245] leading-relaxed pb-6 border-b border-black/8">
+          <p className="text-lg font-semibold text-[#2B2A2E] leading-relaxed pb-6 border-b border-black/8">
             {article.excerpt}
           </p>
 
           <div className="py-8 space-y-8">
             {article.sections.map((sec) => (
               <div key={sec.heading} className="space-y-4">
-                <h2 className="text-2xl font-bold text-[#213245]">{sec.heading}</h2>
+                <h2 className="text-2xl font-bold text-[#2B2A2E]">{sec.heading}</h2>
                 {sec.paragraphs.map((p, i) => (
                   <p key={i} className="body-copy">
                     {p}
                   </p>
                 ))}
                 {sec.bullets && (
-                  <ul className="list-disc pl-6 space-y-2 text-[16px] text-[#59616B]">
+                  <ul className="list-disc pl-6 space-y-2 text-[16px] text-[#555459]">
                     {sec.bullets.map((b) => (
                       <li key={b}>{b}</li>
                     ))}
@@ -84,16 +84,16 @@ export const BlogDetailPage: React.FC = () => {
             ))}
           </div>
 
-          <div className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/12 p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 my-8">
+          <div className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/12 p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 my-8">
             <div>
-              <p className="text-xs font-bold text-[#025EC1]">Medical Review Author</p>
+              <p className="text-xs font-bold text-[#C41E2E]">Medical Review Author</p>
               <Link
                 to={`/doctors/${article.authorSlug}`}
-                className="text-lg font-bold text-[#213245] hover:text-[#025EC1]"
+                className="text-lg font-bold text-[#2B2A2E] hover:text-[#C41E2E]"
               >
                 {article.authorName}
               </Link>
-              <p className="text-sm text-[#59616B]">Aparna Multi Speciality Hospital, Deoghar</p>
+              <p className="text-sm text-[#555459]">Aparna Multi Speciality Hospital, Deoghar</p>
             </div>
             <div className="shrink-0">
               <ClinicButton to={`/book-appointment?doctor=${article.authorSlug}`}>
@@ -103,7 +103,7 @@ export const BlogDetailPage: React.FC = () => {
           </div>
 
           <div className="pt-8 border-t border-black/8">
-            <h3 className="text-xl font-bold text-[#213245] mb-5">More Health Insights</h3>
+            <h3 className="text-xl font-bold text-[#2B2A2E] mb-5">More Health Insights</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {related.map((post) => (
                 <Link
@@ -112,10 +112,10 @@ export const BlogDetailPage: React.FC = () => {
                   className="card-surface p-5 flex flex-col justify-between"
                 >
                   <div>
-                    <p className="text-xs font-semibold text-[#025EC1]">{post.category}</p>
-                    <h4 className="mt-1.5 text-lg font-bold text-[#213245]">{post.title}</h4>
+                    <p className="text-xs font-semibold text-[#C41E2E]">{post.category}</p>
+                    <h4 className="mt-1.5 text-lg font-bold text-[#2B2A2E]">{post.title}</h4>
                   </div>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#025EC1]">
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#C41E2E]">
                     <span>Read Article</span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </span>

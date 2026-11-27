@@ -154,24 +154,24 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
 
   if (submittedResult) {
     return (
-      <div className="rounded-[12px] border border-[#025EC1]/20 bg-[#F5F9FE] p-6 sm:p-8">
+      <div className="rounded-[12px] border border-[#C41E2E]/20 bg-[#FEF7F7] p-6 sm:p-8">
         <div className="flex items-start gap-3">
-          <CheckCircle2 className="w-7 h-7 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+          <CheckCircle2 className="w-7 h-7 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
           <div>
-            <h3 className="text-xl font-bold text-[#213245]">
+            <h3 className="text-xl font-bold text-[#2B2A2E]">
               Appointment Request Logged
             </h3>
-            <p className="mt-2 text-sm sm:text-base text-[#59616B] leading-relaxed">
+            <p className="mt-2 text-sm sm:text-base text-[#555459] leading-relaxed">
               {submittedResult.message}
             </p>
             <div className="mt-4 p-4 rounded-lg bg-white border border-black/8 text-sm space-y-1">
-              <p className="font-semibold text-[#213245]">
-                Request Reference: <span className="text-[#025EC1] tabular-nums">{submittedResult.referenceId}</span>
+              <p className="font-semibold text-[#2B2A2E]">
+                Request Reference: <span className="text-[#C41E2E] tabular-nums">{submittedResult.referenceId}</span>
               </p>
-              <p className="text-[#59616B]">
+              <p className="text-[#555459]">
                 Patient: {patientName} · {department} · {preferredDate} ({preferredTime})
               </p>
-              <p className="text-xs text-[#59616B]/85">
+              <p className="text-xs text-[#555459]/85">
                 Status: Logged for clinic desk scheduling confirmation (not an automated live slot lock).
               </p>
             </div>
@@ -181,7 +181,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
                 setSubmittedResult(null);
                 setMessage('');
               }}
-              className="mt-5 text-sm font-semibold text-[#025EC1] hover:underline cursor-pointer"
+              className="mt-5 text-sm font-semibold text-[#C41E2E] hover:underline cursor-pointer"
             >
               Submit another appointment request
             </button>
@@ -195,7 +195,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
     <form onSubmit={handleSubmit} noValidate className="space-y-5">
       {/* Consultation Mode Toggle */}
       <div>
-        <label className="block text-sm font-semibold text-[#213245] mb-2">
+        <label className="block text-sm font-semibold text-[#2B2A2E] mb-2">
           Consultation Mode
         </label>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
@@ -212,8 +212,8 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
               }
               className={`px-4 py-2.5 rounded-lg text-sm font-semibold border transition-colors cursor-pointer ${
                 consultationType === mode.id
-                  ? 'bg-[#025EC1] text-white border-[#025EC1]'
-                  : 'bg-white text-[#213245] border-[#D1D8E0] hover:border-[#025EC1]'
+                  ? 'bg-[#C41E2E] text-white border-[#C41E2E]'
+                  : 'bg-white text-[#2B2A2E] border-[#E2D6D7] hover:border-[#C41E2E]'
               }`}
             >
               {mode.label}
@@ -224,7 +224,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label htmlFor="appt-name" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="appt-name" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Patient Full Name <span className="text-red-600">*</span>
           </label>
           <input
@@ -233,7 +233,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
             value={patientName}
             onChange={(e) => setPatientName(e.target.value)}
             placeholder="e.g. Aarav Sharma"
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
           {fieldErrors.patientName && (
             <p className="mt-1 text-xs font-medium text-red-600">{fieldErrors.patientName}</p>
@@ -241,7 +241,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
         </div>
 
         <div>
-          <label htmlFor="appt-phone" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="appt-phone" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Phone / WhatsApp Number <span className="text-red-600">*</span>
           </label>
           <input
@@ -250,7 +250,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 98765 43210"
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
           {fieldErrors.phone && (
             <p className="mt-1 text-xs font-medium text-red-600">{fieldErrors.phone}</p>
@@ -258,7 +258,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
         </div>
 
         <div>
-          <label htmlFor="appt-email" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="appt-email" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Email Address <span className="text-red-600">*</span>
           </label>
           <input
@@ -267,7 +267,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="name@example.com"
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
           {fieldErrors.email && (
             <p className="mt-1 text-xs font-medium text-red-600">{fieldErrors.email}</p>
@@ -275,14 +275,14 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
         </div>
 
         <div>
-          <label htmlFor="appt-dept" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="appt-dept" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Department / Treatment <span className="text-red-600">*</span>
           </label>
           <select
             id="appt-dept"
             value={department}
             onChange={(e) => setDepartment(e.target.value)}
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           >
             {DEPARTMENT_OPTIONS.map((opt) => (
               <option key={opt} value={opt}>
@@ -296,14 +296,14 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
         </div>
 
         <div>
-          <label htmlFor="appt-doctor" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="appt-doctor" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Preferred Doctor (Optional)
           </label>
           <select
             id="appt-doctor"
             value={doctorSlug}
             onChange={(e) => setDoctorSlug(e.target.value)}
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           >
             <option value="">Any Available Doctor</option>
             {DOCTORS.map((doc) => (
@@ -316,7 +316,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
 
         {(showCountryField || consultationType === 'international') && (
           <div>
-            <label htmlFor="appt-country" className="block text-sm font-semibold text-[#213245] mb-1.5">
+            <label htmlFor="appt-country" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
               Country of Residence <span className="text-red-600">*</span>
             </label>
             <input
@@ -325,7 +325,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
               value={country}
               onChange={(e) => setCountry(e.target.value)}
               placeholder="e.g. Kenya, UAE, UK"
-              className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+              className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
             />
             {fieldErrors.country && (
               <p className="mt-1 text-xs font-medium text-red-600">{fieldErrors.country}</p>
@@ -334,7 +334,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
         )}
 
         <div>
-          <label htmlFor="appt-date" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="appt-date" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Preferred Date <span className="text-red-600">*</span>
           </label>
           <input
@@ -343,7 +343,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
             min={todayIso}
             value={preferredDate}
             onChange={(e) => setPreferredDate(e.target.value)}
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
           {fieldErrors.preferredDate && (
             <p className="mt-1 text-xs font-medium text-red-600">{fieldErrors.preferredDate}</p>
@@ -351,14 +351,14 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
         </div>
 
         <div>
-          <label htmlFor="appt-time" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="appt-time" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Preferred Time Window <span className="text-red-600">*</span>
           </label>
           <select
             id="appt-time"
             value={preferredTime}
             onChange={(e) => setPreferredTime(e.target.value)}
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           >
             {TIME_SLOTS.map((slot) => (
               <option key={slot} value={slot}>
@@ -373,7 +373,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
       </div>
 
       <div>
-        <label htmlFor="appt-msg" className="block text-sm font-semibold text-[#213245] mb-1.5">
+        <label htmlFor="appt-msg" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
           Symptoms, MRI Notes or Message
         </label>
         <textarea
@@ -382,7 +382,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Briefly describe back/neck symptoms, duration, or prior imaging details..."
-          className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+          className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
         />
       </div>
 
@@ -415,7 +415,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({
               : 'Request Appointment'}
         </ClinicButton>
 
-        <p className="text-xs text-[#59616B] leading-relaxed">
+        <p className="text-xs text-[#555459] leading-relaxed">
           {CLINIC_INFO.hours} · Helpline {CLINIC_INFO.phone} / {CLINIC_INFO.secondaryPhone}
         </p>
       </div>

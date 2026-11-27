@@ -61,7 +61,7 @@ export const TreatmentDetailPage: React.FC<TreatmentDetailPageProps> = ({ forced
         <div className="site-container space-y-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-center">
-              <p className="text-sm font-bold text-[#025EC1] mb-2">Treatment Overview</p>
+              <p className="text-sm font-bold text-[#C41E2E] mb-2">Treatment Overview</p>
               <h2 className="heading-section">Clinical Purpose &amp; Indications</h2>
               <p className="body-copy mt-4">{treatment.overview}</p>
               <div className="mt-7 flex flex-wrap gap-3">
@@ -78,7 +78,7 @@ export const TreatmentDetailPage: React.FC<TreatmentDetailPageProps> = ({ forced
             </div>
 
             <div className="lg:col-span-6">
-              <div className="rounded-[12px] overflow-hidden shadow-[0_2px_12px_rgba(33,50,69,0.08)] h-full min-h-[280px]">
+              <div className="rounded-[12px] overflow-hidden shadow-[0_2px_12px_rgba(43,42,46,0.08)] h-full min-h-[280px]">
                 <SafeImage
                   src={treatment.image}
                   alt={treatment.title}
@@ -90,28 +90,28 @@ export const TreatmentDetailPage: React.FC<TreatmentDetailPageProps> = ({ forced
 
           {/* Symptoms & Approach Split */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/12 p-7 sm:p-8">
-              <h2 className="text-2xl font-bold text-[#213245] mb-4">
+            <div className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/12 p-7 sm:p-8">
+              <h2 className="text-2xl font-bold text-[#2B2A2E] mb-4">
                 Symptoms &amp; Conditions Addressed
               </h2>
               <ul className="space-y-3">
                 {treatment.symptomsAndConditions.map((sym) => (
-                  <li key={sym} className="flex items-start gap-2.5 text-[15px] text-[#213245]">
-                    <CheckCircle2 className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <li key={sym} className="flex items-start gap-2.5 text-[15px] text-[#2B2A2E]">
+                    <CheckCircle2 className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                     <span>{sym}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="rounded-[12px] border border-black/8 bg-white p-7 sm:p-8 shadow-[0_2px_12px_rgba(33,50,69,0.05)]">
-              <h2 className="text-2xl font-bold text-[#213245] mb-4">
+            <div className="rounded-[12px] border border-black/8 bg-white p-7 sm:p-8 shadow-[0_2px_12px_rgba(43,42,46,0.05)]">
+              <h2 className="text-2xl font-bold text-[#2B2A2E] mb-4">
                 Aparna Multi Speciality Hospital Treatment Approach
               </h2>
               <ul className="space-y-3">
                 {treatment.treatmentApproach.map((app) => (
-                  <li key={app} className="flex items-start gap-2.5 text-[15px] text-[#59616B]">
-                    <CheckCircle2 className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <li key={app} className="flex items-start gap-2.5 text-[15px] text-[#555459]">
+                    <CheckCircle2 className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                     <span>{app}</span>
                   </li>
                 ))}
@@ -125,10 +125,10 @@ export const TreatmentDetailPage: React.FC<TreatmentDetailPageProps> = ({ forced
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
               {treatment.benefits.map((benefit, idx) => (
                 <div key={benefit} className="card-surface p-6">
-                  <span className="text-lg font-extrabold text-[#025EC1] tabular-nums">
+                  <span className="text-lg font-extrabold text-[#C41E2E] tabular-nums">
                     0{idx + 1}
                   </span>
-                  <p className="mt-2 text-[15px] font-semibold text-[#213245] leading-relaxed">
+                  <p className="mt-2 text-[15px] font-semibold text-[#2B2A2E] leading-relaxed">
                     {benefit}
                   </p>
                 </div>
@@ -137,13 +137,13 @@ export const TreatmentDetailPage: React.FC<TreatmentDetailPageProps> = ({ forced
           </div>
 
           {/* Procedure Steps */}
-          <div className="rounded-[12px] bg-[#F5F9FE] p-7 sm:p-10 border border-[#025EC1]/12">
+          <div className="rounded-[12px] bg-[#FEF7F7] p-7 sm:p-10 border border-[#C41E2E]/12">
             <h2 className="heading-section mb-8">Step-by-Step Procedure Pathway</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {treatment.procedureSteps.map((step) => (
                 <div key={step.step} className="bg-white rounded-[12px] p-6 border border-black/6">
-                  <h3 className="text-base font-bold text-[#025EC1]">{step.step}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#59616B]">{step.detail}</p>
+                  <h3 className="text-base font-bold text-[#C41E2E]">{step.step}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#555459]">{step.detail}</p>
                 </div>
               ))}
             </div>
@@ -155,9 +155,9 @@ export const TreatmentDetailPage: React.FC<TreatmentDetailPageProps> = ({ forced
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {treatment.technologyUsed.map((tech) => (
                 <div key={tech.name} className="card-surface p-6">
-                  <Cpu className="w-6 h-6 text-[#025EC1] mb-3" aria-hidden="true" />
-                  <h3 className="text-lg font-bold text-[#213245]">{tech.name}</h3>
-                  <p className="mt-2 text-sm text-[#59616B] leading-relaxed">{tech.role}</p>
+                  <Cpu className="w-6 h-6 text-[#C41E2E] mb-3" aria-hidden="true" />
+                  <h3 className="text-lg font-bold text-[#2B2A2E]">{tech.name}</h3>
+                  <p className="mt-2 text-sm text-[#555459] leading-relaxed">{tech.role}</p>
                 </div>
               ))}
             </div>
@@ -195,11 +195,11 @@ export const TreatmentDetailPage: React.FC<TreatmentDetailPageProps> = ({ forced
                     className="card-surface p-6 flex flex-col justify-between"
                   >
                     <div>
-                      <p className="text-xs font-bold text-[#025EC1]">{rel.category}</p>
-                      <h3 className="mt-1 text-lg font-bold text-[#213245]">{rel.title}</h3>
-                      <p className="mt-2 text-sm text-[#59616B] line-clamp-2">{rel.heroSubtitle}</p>
+                      <p className="text-xs font-bold text-[#C41E2E]">{rel.category}</p>
+                      <h3 className="mt-1 text-lg font-bold text-[#2B2A2E]">{rel.title}</h3>
+                      <p className="mt-2 text-sm text-[#555459] line-clamp-2">{rel.heroSubtitle}</p>
                     </div>
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#025EC1]">
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#C41E2E]">
                       <span>View Treatment</span>
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </span>

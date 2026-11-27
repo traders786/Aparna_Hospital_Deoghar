@@ -16,10 +16,10 @@ export const MainLayout: React.FC<MainLayoutProps> = ({ children }) => {
   }, [pathname]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#59616B] overflow-x-clip">
+    <div className="min-h-screen flex flex-col bg-white text-[#555459] overflow-x-clip">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-[#025EC1] focus:text-white focus:px-4 focus:py-2 focus:rounded-md"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-[#C41E2E] focus:text-white focus:px-4 focus:py-2 focus:rounded-md"
       >
         Skip to main content
       </a>

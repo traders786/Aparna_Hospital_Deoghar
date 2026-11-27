@@ -19,29 +19,29 @@ export const Footer: React.FC = () => {
   )}`;
 
   return (
-    <footer className="bg-[#F5F9FE] relative z-10">
+    <footer className="bg-[#FEF7F7] border-t-2 border-[#C41E2E]/15 relative z-10">
       {/* Top Appointment Contact Card Grid */}
       <Reveal direction="up" delay={0.15} duration={0.8} className="py-10 lg:py-[48px]">
         <div className="site-container">
-          <div className="bg-white rounded-[18px] border border-black/[0.04] shadow-[0_2px_18px_rgba(33,50,69,0.03)] px-6 py-6 sm:px-8 sm:py-7 lg:px-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="bg-white rounded-[18px] border border-black/[0.04] shadow-[0_2px_18px_rgba(43,42,46,0.03)] px-6 py-6 sm:px-8 sm:py-7 lg:px-10 grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Clinic Phones (Momentum & Nichtipur) */}
             <div className="flex items-center gap-4 min-w-0">
-              <div className="w-[54px] h-[54px] rounded-[14px] bg-[#025EC1] text-white flex items-center justify-center shrink-0">
+              <div className="w-[54px] h-[54px] rounded-[14px] bg-[#C41E2E] text-white flex items-center justify-center shrink-0">
                 <Phone className="w-6 h-6" strokeWidth={1.9} />
               </div>
               <div className="flex flex-col min-w-0">
-                <span className="text-xs font-semibold text-[#59616B]">Clinic Phones</span>
+                <span className="text-xs font-semibold text-[#555459]">Clinic Phones</span>
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-0.5">
                   <a
                     href={CLINIC_INFO.phoneHref}
-                    className="text-[14.5px] font-semibold text-[#213245] hover:text-[#025EC1] transition-colors tracking-wide tabular-nums"
+                    className="text-[14.5px] font-semibold text-[#2B2A2E] hover:text-[#C41E2E] transition-colors tracking-wide tabular-nums"
                   >
                     {CLINIC_INFO.phone}
                   </a>
-                  <span className="text-[#59616B]/50" aria-hidden="true">/</span>
+                  <span className="text-[#555459]/50" aria-hidden="true">/</span>
                   <a
                     href={CLINIC_INFO.secondaryPhoneHref}
-                    className="text-[14.5px] font-semibold text-[#213245] hover:text-[#025EC1] transition-colors tracking-wide tabular-nums"
+                    className="text-[14.5px] font-semibold text-[#2B2A2E] hover:text-[#C41E2E] transition-colors tracking-wide tabular-nums"
                   >
                     {CLINIC_INFO.secondaryPhone}
                   </a>
@@ -51,14 +51,14 @@ export const Footer: React.FC = () => {
 
             {/* E-mail */}
             <div className="flex items-center gap-4 min-w-0">
-              <div className="w-[54px] h-[54px] rounded-[14px] bg-[#025EC1] text-white flex items-center justify-center shrink-0">
+              <div className="w-[54px] h-[54px] rounded-[14px] bg-[#C41E2E] text-white flex items-center justify-center shrink-0">
                 <Mail className="w-6 h-6" strokeWidth={1.9} />
               </div>
               <div className="flex flex-col min-w-0">
-                <span className="text-xs font-semibold text-[#59616B]">E-Mail</span>
+                <span className="text-xs font-semibold text-[#555459]">E-Mail</span>
                 <a
                   href={`mailto:${CLINIC_INFO.email}`}
-                  className="text-[15px] font-semibold text-[#213245] hover:text-[#025EC1] transition-colors mt-0.5 break-all sm:break-normal truncate"
+                  className="text-[15px] font-semibold text-[#2B2A2E] hover:text-[#C41E2E] transition-colors mt-0.5 break-all sm:break-normal truncate"
                 >
                   {CLINIC_INFO.email}
                 </a>
@@ -67,16 +67,16 @@ export const Footer: React.FC = () => {
 
             {/* Chat on WhatsApp */}
             <div className="flex items-center gap-4 min-w-0">
-              <div className="w-[54px] h-[54px] rounded-[14px] bg-[#025EC1] text-white flex items-center justify-center shrink-0">
+              <div className="w-[54px] h-[54px] rounded-[14px] bg-[#C41E2E] text-white flex items-center justify-center shrink-0">
                 <MessageCircle className="w-6 h-6" strokeWidth={1.9} />
               </div>
               <div className="flex flex-col min-w-0">
-                <span className="text-xs font-semibold text-[#59616B]">Chat With Us</span>
+                <span className="text-xs font-semibold text-[#555459]">Chat With Us</span>
                 <a
                   href={whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[15px] font-semibold text-[#213245] hover:text-[#025EC1] transition-colors mt-0.5 truncate"
+                  className="text-[15px] font-semibold text-[#2B2A2E] hover:text-[#C41E2E] transition-colors mt-0.5 truncate"
                 >
                   Chat on WhatsApp
                 </a>
@@ -101,7 +101,7 @@ export const Footer: React.FC = () => {
                   />
                 </Link>
               </div>
-              <p className="text-[14.5px] leading-[1.65] text-[#59616B] mb-6">
+              <p className="text-[14.5px] leading-[1.65] text-[#555459] mb-6">
                 {CLINIC_INFO.fullTitle}. Led by Dr. Vijay Kumar (M.B.B.S, M.S, FMAS, FIAGES) and Dr. Bina Kumari (M.B.B.S, DGO) — delivering trusted Maternity, Delivery &amp; Cesarean, General Surgery, and Laparoscopic Surgery near Bajla Chowk, Deoghar.
               </p>
 
@@ -162,47 +162,47 @@ export const Footer: React.FC = () => {
               className="lg:col-span-5 footer-links-bordered grid grid-cols-2 gap-6"
             >
               <div>
-                <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#213245] mb-4">
+                <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#2B2A2E] mb-4">
                   Quick Links
                 </h4>
-                <ul className="space-y-2.5 text-[14px] font-medium text-[#59616B]">
+                <ul className="space-y-2.5 text-[14px] font-medium text-[#555459]">
                   <li>
-                    <Link to="/about/overview" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/about/overview" className="hover:text-[#C41E2E] transition-colors">
                       About Aparna Hospital
                     </Link>
                   </li>
                   <li>
-                    <Link to="/about/facilities" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/about/facilities" className="hover:text-[#C41E2E] transition-colors">
                       Our Facilities
                     </Link>
                   </li>
                   <li>
-                    <Link to="/about/vision-mission" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/about/vision-mission" className="hover:text-[#C41E2E] transition-colors">
                       Vision &amp; Mission
                     </Link>
                   </li>
                   <li>
-                    <Link to="/research" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/research" className="hover:text-[#C41E2E] transition-colors">
                       Media &amp; Updates
                     </Link>
                   </li>
                   <li>
-                    <Link to="/doctors" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/doctors" className="hover:text-[#C41E2E] transition-colors">
                       Our Doctors
                     </Link>
                   </li>
                   <li>
-                    <Link to="/careers/fellowship" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/careers/fellowship" className="hover:text-[#C41E2E] transition-colors">
                       Training &amp; Careers
                     </Link>
                   </li>
                   <li>
-                    <Link to="/contact" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/contact" className="hover:text-[#C41E2E] transition-colors">
                       Contact Us
                     </Link>
                   </li>
                   <li>
-                    <Link to="/blog" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/blog" className="hover:text-[#C41E2E] transition-colors">
                       Health Blog
                     </Link>
                   </li>
@@ -210,42 +210,42 @@ export const Footer: React.FC = () => {
               </div>
 
               <div>
-                <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#213245] mb-4">
+                <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#2B2A2E] mb-4">
                   Our Services
                 </h4>
-                <ul className="space-y-2.5 text-[14px] font-medium text-[#59616B]">
+                <ul className="space-y-2.5 text-[14px] font-medium text-[#555459]">
                   <li>
-                    <Link to="/treatments/delivery-and-cesarean" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/treatments/delivery-and-cesarean" className="hover:text-[#C41E2E] transition-colors">
                       Delivery and Cesarean
                     </Link>
                   </li>
                   <li>
-                    <Link to="/treatments/obstetrics-and-gynaecology" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/treatments/obstetrics-and-gynaecology" className="hover:text-[#C41E2E] transition-colors">
                       Obstetrics &amp; Gynaecology
                     </Link>
                   </li>
                   <li>
-                    <Link to="/treatments/general-surgery" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/treatments/general-surgery" className="hover:text-[#C41E2E] transition-colors">
                       General Surgery
                     </Link>
                   </li>
                   <li>
-                    <Link to="/treatments/urology-and-endourology" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/treatments/urology-and-endourology" className="hover:text-[#C41E2E] transition-colors">
                       Urology &amp; Endourology
                     </Link>
                   </li>
                   <li>
-                    <Link to="/treatments/laparoscopic-surgery" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/treatments/laparoscopic-surgery" className="hover:text-[#C41E2E] transition-colors">
                       Laparoscopic Surgery
                     </Link>
                   </li>
                   <li>
-                    <Link to="/treatments/plastic-surgery" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/treatments/plastic-surgery" className="hover:text-[#C41E2E] transition-colors">
                       Plastic Surgery
                     </Link>
                   </li>
                   <li>
-                    <Link to="/treatments/medicine-facility" className="hover:text-[#025EC1] transition-colors">
+                    <Link to="/treatments/medicine-facility" className="hover:text-[#C41E2E] transition-colors">
                       Medicine Facility
                     </Link>
                   </li>
@@ -255,29 +255,29 @@ export const Footer: React.FC = () => {
 
             {/* Contact Info Column */}
             <Reveal direction="up" delay={0.25} duration={0.8} className="lg:col-span-3">
-              <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#213245] mb-4">
+              <h4 className="text-[13px] font-bold uppercase tracking-wider text-[#2B2A2E] mb-4">
                 Our Centers
               </h4>
               <div className="space-y-4">
                 {CLINIC_INFO.centers.map((center) => (
                   <div key={center.name} className="flex items-start gap-3">
-                    <MapPin className="w-4 h-4 text-[#025EC1] shrink-0 mt-1" strokeWidth={1.9} />
+                    <MapPin className="w-4 h-4 text-[#C41E2E] shrink-0 mt-1" strokeWidth={1.9} />
                     <div className="flex flex-col gap-0.5 min-w-0">
                       <Link
                         to="/contact"
-                        className="text-[13.5px] font-bold text-[#213245] hover:text-[#025EC1] transition-colors leading-snug"
+                        className="text-[13.5px] font-bold text-[#2B2A2E] hover:text-[#C41E2E] transition-colors leading-snug"
                       >
                         {center.name}
                       </Link>
-                      <span className="text-[13px] text-[#59616B] leading-snug">
+                      <span className="text-[13px] text-[#555459] leading-snug">
                         {center.address}
                       </span>
-                      <span className="text-[12px] font-medium text-[#59616B] tabular-nums">
+                      <span className="text-[12px] font-medium text-[#555459] tabular-nums">
                         {center.timings}
                       </span>
                       <a
                         href={center.phoneHref}
-                        className="text-[12.5px] font-semibold text-[#025EC1] hover:underline tabular-nums"
+                        className="text-[12.5px] font-semibold text-[#C41E2E] hover:underline tabular-nums"
                       >
                         {center.phone}
                       </a>
@@ -285,7 +285,7 @@ export const Footer: React.FC = () => {
                   </div>
                 ))}
 
-                <div className="inline-block px-4 py-2 rounded-[12px] border border-black/10 bg-white/60 text-[12.5px] font-semibold text-[#213245]">
+                <div className="inline-block px-4 py-2 rounded-[12px] border border-black/10 bg-white/60 text-[12.5px] font-semibold text-[#2B2A2E]">
                   {CLINIC_INFO.leadDoctorFellowship} · {CLINIC_INFO.badgeLabel}
                 </div>
               </div>
@@ -298,17 +298,17 @@ export const Footer: React.FC = () => {
       <div className="pb-6 lg:pb-8">
         <div className="site-container">
           <div className="bg-white rounded-[14px] border border-black/[0.04] px-6 sm:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-            <p className="text-xs sm:text-sm text-[#59616B]">
+            <p className="text-xs sm:text-sm text-[#555459]">
               © {new Date().getFullYear()} {CLINIC_INFO.fullTitle}
             </p>
-            <div className="footer-slash-links flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2 text-xs sm:text-sm font-medium text-[#59616B]">
-              <Link to="/privacy-policy" className="hover:text-[#025EC1] hover:underline">
+            <div className="footer-slash-links flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2 text-xs sm:text-sm font-medium text-[#555459]">
+              <Link to="/privacy-policy" className="hover:text-[#C41E2E] hover:underline">
                 Privacy Policy
               </Link>
-              <Link to="/terms-conditions" className="hover:text-[#025EC1] hover:underline">
+              <Link to="/terms-conditions" className="hover:text-[#C41E2E] hover:underline">
                 Terms &amp; Conditions
               </Link>
-              <Link to="/refund-policy" className="hover:text-[#025EC1] hover:underline">
+              <Link to="/refund-policy" className="hover:text-[#C41E2E] hover:underline">
                 Refund Policy
               </Link>
             </div>

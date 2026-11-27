@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { CheckCircle2, FileText, Phone } from 'lucide-react';
 import { useDocumentMeta } from '../../hooks/useDocumentMeta';
 import { PageBanner } from '../../components/Hero/PageBanner';
@@ -55,10 +55,10 @@ export const InsuranceTPAPage: React.FC = () => {
             <h2 className="heading-section mb-8">How Cashless TPA Processing Works</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {processSteps.map((s) => (
-                <div key={s.step} className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/12 p-6">
-                  <span className="text-2xl font-extrabold text-[#025EC1] tabular-nums">{s.step}</span>
-                  <h3 className="mt-2 text-lg font-bold text-[#213245]">{s.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#59616B]">{s.detail}</p>
+                <div key={s.step} className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/12 p-6">
+                  <span className="text-2xl font-extrabold text-[#C41E2E] tabular-nums">{s.step}</span>
+                  <h3 className="mt-2 text-lg font-bold text-[#2B2A2E]">{s.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#555459]">{s.detail}</p>
                 </div>
               ))}
             </div>
@@ -74,9 +74,9 @@ export const InsuranceTPAPage: React.FC = () => {
                 {INSURANCE_TPA_PARTNERS.map((partner) => (
                   <div
                     key={partner}
-                    className="flex items-center gap-2.5 rounded-lg border border-black/8 bg-white px-4 py-3 text-sm font-semibold text-[#213245]"
+                    className="flex items-center gap-2.5 rounded-lg border border-black/8 bg-white px-4 py-3 text-sm font-semibold text-[#2B2A2E]"
                   >
-                    <CheckCircle2 className="w-4 h-4 text-[#025EC1] shrink-0" aria-hidden="true" />
+                    <CheckCircle2 className="w-4 h-4 text-[#C41E2E] shrink-0" aria-hidden="true" />
                     <span>{partner}</span>
                   </div>
                 ))}
@@ -85,11 +85,11 @@ export const InsuranceTPAPage: React.FC = () => {
 
             <div className="lg:col-span-5 space-y-6">
               <div className="card-surface p-7 space-y-4">
-                <div className="flex items-center gap-2.5 text-[#025EC1]">
+                <div className="flex items-center gap-2.5 text-[#C41E2E]">
                   <FileText className="w-5 h-5" aria-hidden="true" />
-                  <h3 className="text-xl font-bold text-[#213245]">Documents Required</h3>
+                  <h3 className="text-xl font-bold text-[#2B2A2E]">Documents Required</h3>
                 </div>
-                <ul className="space-y-2.5 text-sm text-[#59616B] list-disc pl-5">
+                <ul className="space-y-2.5 text-sm text-[#555459] list-disc pl-5">
                   <li>Valid Health Insurance Policy Card / E-Card</li>
                   <li>Government Photo ID (Aadhaar / PAN / Passport)</li>
                   <li>Consultation prescription advising hospitalization</li>
@@ -98,8 +98,8 @@ export const InsuranceTPAPage: React.FC = () => {
                 </ul>
 
                 <div className="pt-3 border-t border-black/8">
-                  <p className="text-sm font-semibold text-[#213245] flex items-center gap-2">
-                    <Phone className="w-4 h-4 text-[#025EC1]" aria-hidden="true" />
+                  <p className="text-sm font-semibold text-[#2B2A2E] flex items-center gap-2">
+                    <Phone className="w-4 h-4 text-[#C41E2E]" aria-hidden="true" />
                     <span>TPA Desk Helpline: {CLINIC_INFO.phone}</span>
                   </p>
                 </div>

@@ -68,7 +68,7 @@ const WHY_CHOOSE_ITEMS = [
 
 const KickerMark: React.FC<{ label: string; light?: boolean }> = ({ label, light = false }) => (
   <span
-    className={`sub-title-kicker ${light ? '!text-[#9EC5FE]' : '!text-[#025EC1]'}`}
+    className={`sub-title-kicker ${light ? '!text-[#FFD1D6]' : '!text-[#C41E2E]'}`}
   >
     <svg
       width="22"
@@ -186,7 +186,7 @@ export const HomePage: React.FC = () => {
           <div className="relative z-10 site-container">
             <div className="min-h-0 md:min-h-[640px] xl:min-h-[700px] pt-8 pb-10 md:pt-[70px] xl:pt-[90px] md:pb-[190px] xl:pb-[180px] flex items-center">
               <div className="max-w-[760px] w-full">
-                <span className="inline-flex items-center gap-2 text-[#025EC1] text-[13px] sm:text-[14px] font-semibold leading-none bg-[#025EC1]/[0.07] px-4 py-2.5 rounded-full mb-6">
+                <span className="inline-flex items-center gap-2 text-[#C41E2E] text-[13px] sm:text-[14px] font-semibold leading-none bg-[#C41E2E]/[0.07] px-4 py-2.5 rounded-full mb-6">
                   <HeartHandshake className="w-[18px] h-[18px] shrink-0" aria-hidden="true" />
                   <span>{CLINIC_INFO.leadDoctorFellowship} · {CLINIC_INFO.badgeLabel}</span>
                 </span>
@@ -195,12 +195,12 @@ export const HomePage: React.FC = () => {
                   Experience Quality Healthcare at Aparna Multi Speciality Hospital, Deoghar
                 </h1>
 
-                <p className="mt-5 text-[16px] sm:text-[18px] leading-[1.56] text-[#59616B] max-w-[660px] font-medium">
+                <p className="mt-5 text-[16px] sm:text-[18px] leading-[1.56] text-[#555459] max-w-[660px] font-medium">
                   Quality Care for{' '}
-                  <strong className="font-bold text-[#213245]">
+                  <strong className="font-bold text-[#2B2A2E]">
                     Maternity, Delivery &amp; Cesarean, Obstetrics &amp; Gynaecology, General Surgery &amp; Laparoscopic Surgery
                   </strong>{' '}
-                  in Deoghar, Jharkhand — led by <strong className="font-bold text-[#213245]">{CLINIC_INFO.leadDoctor}</strong>.
+                  in Deoghar, Jharkhand — led by <strong className="font-bold text-[#2B2A2E]">{CLINIC_INFO.leadDoctor}</strong>.
                 </p>
 
                 <div className="mt-6 flex items-center flex-wrap gap-3.5">
@@ -222,10 +222,10 @@ export const HomePage: React.FC = () => {
                 <ThumbsUp className="w-8 h-8" strokeWidth={1.8} />
               </div>
               <div>
-                <h2 className="text-[19px] sm:text-[22px] font-bold text-[#213245] leading-tight">
+                <h2 className="text-[19px] sm:text-[22px] font-bold text-[#2B2A2E] leading-tight">
                   Dr. Vijay Kumar &amp; Dr. Bina Kumari
                 </h2>
-                <p className="mt-1.5 text-[14.5px] sm:text-[15.5px] leading-[1.35] text-[#59616B]">
+                <p className="mt-1.5 text-[14.5px] sm:text-[15.5px] leading-[1.35] text-[#555459]">
                   Laparoscopic &amp; General Surgeon (MAMC &amp; LNJP) · Gynecologist &amp; Obstetrician (DGO)
                 </p>
               </div>
@@ -236,10 +236,10 @@ export const HomePage: React.FC = () => {
                 <Lightbulb className="w-8 h-8" strokeWidth={1.8} />
               </div>
               <div>
-                <h2 className="text-[19px] sm:text-[22px] font-bold text-[#213245] leading-tight">
+                <h2 className="text-[19px] sm:text-[22px] font-bold text-[#2B2A2E] leading-tight">
                   Near Bajla Chowk, Deoghar
                 </h2>
-                <p className="mt-1.5 text-[14.5px] sm:text-[15.5px] leading-[1.35] text-[#59616B]">
+                <p className="mt-1.5 text-[14.5px] sm:text-[15.5px] leading-[1.35] text-[#555459]">
                   OPD: Mon–Sat 10 AM – 4 PM · Sun 10 AM – 2 PM · 24×7 Emergency ({CLINIC_INFO.phone})
                 </p>
               </div>
@@ -259,7 +259,7 @@ export const HomePage: React.FC = () => {
               <div className="lg:col-span-6 flex flex-col justify-between">
                 <Reveal direction="left" delay={0.15} duration={0.85} className="h-full flex flex-col justify-between">
                   {/* Krishna & Kubja Healing Classical Artwork */}
-                  <div className="rounded-[18px] overflow-hidden bg-[#EDF4FB] shadow-[0_2px_12px_rgba(33,50,69,0.05)] aspect-[16/10] w-full">
+                  <div className="rounded-[18px] overflow-hidden bg-[#FDF2F3] shadow-[0_2px_12px_rgba(43,42,46,0.05)] aspect-[16/10] w-full">
                     <SafeImage
                       src={CLINIC_IMAGES.heritageHealing}
                       alt="Classical heritage painting depicting Lord Krishna performing gentle spine deformity correction on Kubja in Mathura"
@@ -271,21 +271,21 @@ export const HomePage: React.FC = () => {
                   <div className="about-left-bottom">
                       {/* Card 1: 9+ years */}
                       <div className="experience-area">
-                        <div className="flex items-baseline text-[#1E3048] text-[32px] sm:text-[36px] font-bold leading-none tracking-tight mb-1">
+                        <div className="flex items-baseline text-[#2B2A2E] text-[32px] sm:text-[36px] font-bold leading-none tracking-tight mb-1">
                           <CounterUp target={9} formatLocale={false} />
-                          <sup className="text-[19px] ml-0.5 text-[#025EC1]">+</sup>
+                          <sup className="text-[19px] ml-0.5 text-[#C41E2E]">+</sup>
                         </div>
-                        <p className="text-[12px] font-medium text-[#59616B] leading-tight">
+                        <p className="text-[12px] font-medium text-[#555459] leading-tight">
                           years of healthcare experience in Deoghar
                         </p>
                       </div>
 
                       {/* Card 2: Excellence in Care */}
                       <div className="author-area">
-                        <span className="text-[13.5px] font-bold text-[#1E3048] leading-tight">
+                        <span className="text-[13.5px] font-bold text-[#2B2A2E] leading-tight">
                           Maternity &amp; Surgical Care
                         </span>
-                        <div className="pl-3 border-l border-[#D1DCE8] shrink-0 flex items-center">
+                        <div className="pl-3 border-l border-[#E2D6D7] shrink-0 flex items-center">
                           <img
                             src="/images/aparna-logo.png"
                             alt="Aparna Multi Speciality Hospital"
@@ -300,12 +300,12 @@ export const HomePage: React.FC = () => {
               {/* Right Column: Editorial Story, Counters, CTA & Rotating Reach Badge (Slides in from Right to Left) */}
               <div className="lg:col-span-6 flex flex-col justify-between">
                 <Reveal direction="right" delay={0.2} duration={0.85} className="h-full">
-                  <div className="relative bg-[#F5F8FC] rounded-[20px] p-5 sm:p-6 lg:p-7 shadow-[0_2px_14px_rgba(33,50,69,0.03)] h-full flex flex-col justify-between">
+                  <div className="relative bg-[#FEF7F7] rounded-[20px] p-5 sm:p-6 lg:p-7 shadow-[0_2px_14px_rgba(43,42,46,0.03)] h-full flex flex-col justify-between">
                     <div>
                       {/* Top Leaf Icon + Kicker */}
                       <div className="flex items-center gap-1.5 mb-2">
                         <svg
-                          className="w-3.5 h-3.5 text-[#E1533A]"
+                          className="w-3.5 h-3.5 text-[#C41E2E]"
                           viewBox="0 0 24 24"
                           fill="none"
                           stroke="currentColor"
@@ -317,46 +317,46 @@ export const HomePage: React.FC = () => {
                           <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
                           <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
                         </svg>
-                        <span className="text-[#E1533A] text-[11px] font-bold tracking-[0.14em] uppercase">
+                        <span className="text-[#C41E2E] text-[11px] font-bold tracking-[0.14em] uppercase">
                           ABOUT APARNA HOSPITAL
                         </span>
                       </div>
 
                       {/* Section Title */}
-                      <h2 className="text-[20px] sm:text-[23px] lg:text-[25px] font-bold text-[#1E3048] leading-[1.25] tracking-tight mb-2.5">
+                      <h2 className="text-[20px] sm:text-[23px] lg:text-[25px] font-bold text-[#2B2A2E] leading-[1.25] tracking-tight mb-2.5">
                         Experience the Best Healthcare Services in Deoghar
                       </h2>
 
                       {/* Story Paragraphs */}
-                      <p className="text-[13px] sm:text-[13.5px] leading-[1.55] text-[#59616B] mb-2">
+                      <p className="text-[13px] sm:text-[13.5px] leading-[1.55] text-[#555459] mb-2">
                         Aparna Multi Speciality Hospital is a trusted hospital in Deoghar for Delivery and Cesarean, Obstetrics and Gynaecology, General Surgery, and Laparoscopic Surgery—equipped with a Modular OT, dedicated labour room, and 24-hour in-house medicine.
                       </p>
-                      <p className="text-[13px] sm:text-[13.5px] leading-[1.55] text-[#59616B] mb-4">
+                      <p className="text-[13px] sm:text-[13.5px] leading-[1.55] text-[#555459] mb-4">
                         Led by Dr. Vijay Kumar (Former Senior Doctor, Maulana Azad Medical College &amp; Lok Nayak Hospital, New Delhi) and Dr. Bina Kumari (M.B.B.S, DGO), our team delivers compassionate, affordable healthcare with feel-like-home inpatient services.
                       </p>
 
                       {/* Fun Facts / Counters */}
                       <div className="flex items-center gap-6 sm:gap-8 mb-4">
-                        <div className="relative pr-6 sm:pr-8 border-r border-[#D1DCE8]">
-                          <div className="flex items-baseline text-[#1E3048] text-[30px] sm:text-[34px] font-bold leading-none tracking-tight mb-0.5">
+                        <div className="relative pr-6 sm:pr-8 border-r border-[#E2D6D7]">
+                          <div className="flex items-baseline text-[#2B2A2E] text-[30px] sm:text-[34px] font-bold leading-none tracking-tight mb-0.5">
                             <CounterUp target={1237} formatLocale={false} />
-                            <sup className="text-[18px] ml-0.5 text-[#025EC1]">+</sup>
+                            <sup className="text-[18px] ml-0.5 text-[#C41E2E]">+</sup>
                           </div>
                           <Link
                             to="/about/overview"
-                            className="group inline-flex items-center gap-1 text-[12.5px] font-medium text-[#59616B] hover:text-[#025EC1] transition-colors"
+                            className="group inline-flex items-center gap-1 text-[12.5px] font-medium text-[#555459] hover:text-[#C41E2E] transition-colors"
                           >
                             <span>Patients Treated</span>
-                            <ArrowUpRight className="w-3 h-3 text-[#025EC1] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                            <ArrowUpRight className="w-3 h-3 text-[#C41E2E] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                           </Link>
                         </div>
 
                         <div>
-                          <div className="flex items-baseline text-[#1E3048] text-[30px] sm:text-[34px] font-bold leading-none tracking-tight mb-0.5">
+                          <div className="flex items-baseline text-[#2B2A2E] text-[30px] sm:text-[34px] font-bold leading-none tracking-tight mb-0.5">
                             <CounterUp target={82} formatLocale={false} />
-                            <sup className="text-[18px] ml-0.5 text-[#025EC1]">/day</sup>
+                            <sup className="text-[18px] ml-0.5 text-[#C41E2E]">/day</sup>
                           </div>
-                          <p className="text-[12.5px] font-medium text-[#59616B]">Patients Every Day</p>
+                          <p className="text-[12.5px] font-medium text-[#555459]">Patients Every Day</p>
                         </div>
                       </div>
                     </div>
@@ -365,7 +365,7 @@ export const HomePage: React.FC = () => {
                     <div className="flex items-center justify-between gap-3 pt-3 border-t border-black/[0.05]">
                       <Link
                         to="/about/overview"
-                        className="inline-flex items-center gap-1.5 bg-[#025EC1] hover:bg-[#024EA2] text-white text-[13.5px] font-semibold px-5 py-2.5 rounded-full transition-all duration-300 shadow-xs hover:shadow-md hover:translate-y-[-1px]"
+                        className="inline-flex items-center gap-1.5 bg-[#C41E2E] hover:bg-[#024EA2] text-white text-[13.5px] font-semibold px-5 py-2.5 rounded-full transition-all duration-300 shadow-xs hover:shadow-md hover:translate-y-[-1px]"
                       >
                         <ArrowUpRight className="w-4 h-4" strokeWidth={2.2} />
                         <span>Learn More</span>
@@ -401,8 +401,8 @@ export const HomePage: React.FC = () => {
                           </text>
                         </svg>
                         {/* Center MapPin White Circle */}
-                        <span className="absolute w-[32px] h-[32px] rounded-full bg-white shadow-xs flex items-center justify-center text-[#025EC1] transition-transform duration-300 group-hover:scale-110">
-                          <MapPin className="w-3.5 h-3.5 text-[#025EC1]" strokeWidth={2.2} />
+                        <span className="absolute w-[32px] h-[32px] rounded-full bg-white shadow-xs flex items-center justify-center text-[#C41E2E] transition-transform duration-300 group-hover:scale-110">
+                          <MapPin className="w-3.5 h-3.5 text-[#C41E2E]" strokeWidth={2.2} />
                         </span>
                       </Link>
                     </div>
@@ -441,17 +441,17 @@ export const HomePage: React.FC = () => {
                       <div
                         key={`r1-${dup}-${item.id}`}
                         className={`w-[320px] sm:w-[370px] shrink-0 rounded-[12px] p-7 sm:p-9 flex items-start gap-5 ${
-                          isOdd ? 'bg-[#025EC1]/[0.06]' : 'bg-[#59616B]/[0.06]'
+                          isOdd ? 'bg-[#C41E2E]/[0.06]' : 'bg-[#555459]/[0.06]'
                         }`}
                       >
-                        <span className="w-[50px] h-[50px] rounded-full bg-[#59616B] text-white flex items-center justify-center shrink-0">
+                        <span className="w-[50px] h-[50px] rounded-full bg-[#555459] text-white flex items-center justify-center shrink-0">
                           <Icon className="w-6 h-6" strokeWidth={1.9} />
                         </span>
                         <div>
-                          <h3 className="text-[20px] font-bold text-[#213245] capitalize leading-tight">
+                          <h3 className="text-[20px] font-bold text-[#2B2A2E] capitalize leading-tight">
                             {item.title}
                           </h3>
-                          <p className="mt-2 text-[15px] leading-[1.55] text-[#59616B]">
+                          <p className="mt-2 text-[15px] leading-[1.55] text-[#555459]">
                             {item.description}
                           </p>
                         </div>
@@ -473,17 +473,17 @@ export const HomePage: React.FC = () => {
                       <div
                         key={`r2-${dup}-${item.id}`}
                         className={`w-[320px] sm:w-[370px] shrink-0 rounded-[12px] p-7 sm:p-9 flex items-start gap-5 ${
-                          isOdd ? 'bg-[#59616B]/[0.06]' : 'bg-[#025EC1]/[0.06]'
+                          isOdd ? 'bg-[#555459]/[0.06]' : 'bg-[#C41E2E]/[0.06]'
                         }`}
                       >
-                        <span className="w-[50px] h-[50px] rounded-full bg-[#59616B] text-white flex items-center justify-center shrink-0">
+                        <span className="w-[50px] h-[50px] rounded-full bg-[#555459] text-white flex items-center justify-center shrink-0">
                           <Icon className="w-6 h-6" strokeWidth={1.9} />
                         </span>
                         <div>
-                          <h3 className="text-[20px] font-bold text-[#213245] capitalize leading-tight">
+                          <h3 className="text-[20px] font-bold text-[#2B2A2E] capitalize leading-tight">
                             {item.title}
                           </h3>
-                          <p className="mt-2 text-[15px] leading-[1.55] text-[#59616B]">
+                          <p className="mt-2 text-[15px] leading-[1.55] text-[#555459]">
                             {item.description}
                           </p>
                         </div>
@@ -552,25 +552,25 @@ export const HomePage: React.FC = () => {
             <div className="lg:col-span-8">
               <div
                 role="tabpanel"
-                className="border border-[#213245]/10 rounded-[22px] p-5 sm:p-8 h-full flex flex-col justify-between bg-white"
+                className="border border-[#2B2A2E]/10 rounded-[22px] p-5 sm:p-8 h-full flex flex-col justify-between bg-white"
               >
                 <div className="flex flex-col sm:flex-row gap-5 items-start">
-                  <div className="w-[62px] h-[62px] sm:w-[70px] sm:h-[70px] rounded-[12px] border border-[#59616B]/15 bg-white flex items-center justify-center shrink-0 text-[#025EC1]">
+                  <div className="w-[62px] h-[62px] sm:w-[70px] sm:h-[70px] rounded-[12px] border border-[#555459]/15 bg-white flex items-center justify-center shrink-0 text-[#C41E2E]">
                     <Stethoscope className="w-8 h-8" strokeWidth={1.7} />
                   </div>
 
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-3">
-                      <span className="lg:hidden text-xs font-bold text-[#025EC1] tabular-nums">
+                      <span className="lg:hidden text-xs font-bold text-[#C41E2E] tabular-nums">
                         {activeClinic.num} / 12
                       </span>
                     </div>
-                    <h3 className="text-2xl sm:text-[32px] font-bold text-[#213245] leading-[1.25] capitalize">
+                    <h3 className="text-2xl sm:text-[32px] font-bold text-[#2B2A2E] leading-[1.25] capitalize">
                       {activeClinic.title}
                     </h3>
                     <p className="body-copy mt-2.5">{activeClinic.description}</p>
                     <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-                      <span className="text-xs font-semibold text-[#59616B] min-w-0">
+                      <span className="text-xs font-semibold text-[#555459] min-w-0">
                         Clinic Lead: {activeClinic.lead}
                       </span>
                       <Link to={activeClinic.link} className="text-btn shrink-0">
@@ -586,7 +586,7 @@ export const HomePage: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="mt-5 rounded-[16px] overflow-hidden border border-[#213245]/[0.06] h-[240px] sm:h-[320px] lg:h-[360px] w-full bg-[#F5F9FE]">
+                <div className="mt-5 rounded-[16px] overflow-hidden border border-[#2B2A2E]/[0.06] h-[240px] sm:h-[320px] lg:h-[360px] w-full bg-[#FEF7F7]">
                   <SafeImage
                     src={activeClinic.image}
                     alt={`${activeClinic.title} clinic pathway`}
@@ -604,7 +604,7 @@ export const HomePage: React.FC = () => {
                         prev === 0 ? SPECIALTY_CLINICS.length - 1 : prev - 1
                       )
                     }
-                    className="w-11 h-11 rounded-full border border-[#025EC1]/25 text-[#025EC1] hover:bg-[#025EC1] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                    className="w-11 h-11 rounded-full border border-[#C41E2E]/25 text-[#C41E2E] hover:bg-[#C41E2E] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
                   >
                     <ArrowLeft className="w-4 h-4" />
                   </button>
@@ -617,7 +617,7 @@ export const HomePage: React.FC = () => {
                         aria-label={`Show ${c.title}`}
                         onClick={() => setActiveClinicIdx(idx)}
                         className={`h-2 rounded-full transition-all cursor-pointer ${
-                          idx === activeClinicIdx ? 'w-6 bg-[#025EC1]' : 'w-2 bg-[#025EC1]/30'
+                          idx === activeClinicIdx ? 'w-6 bg-[#C41E2E]' : 'w-2 bg-[#C41E2E]/30'
                         }`}
                       />
                     ))}
@@ -629,7 +629,7 @@ export const HomePage: React.FC = () => {
                     onClick={() =>
                       setActiveClinicIdx((prev) => (prev + 1) % SPECIALTY_CLINICS.length)
                     }
-                    className="w-11 h-11 rounded-full border border-[#025EC1]/25 text-[#025EC1] hover:bg-[#025EC1] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                    className="w-11 h-11 rounded-full border border-[#C41E2E]/25 text-[#C41E2E] hover:bg-[#C41E2E] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
                   >
                     <ArrowRight className="w-4 h-4" />
                   </button>
@@ -643,7 +643,7 @@ export const HomePage: React.FC = () => {
       {/* ============================================================
           SECTION 5: MEET OUR EXPERTS — 6-UP COMPACT PORTRAIT CAROUSEL
       ============================================================ */}
-      <section className="py-16 lg:py-[100px] bg-[#F5F6F6]">
+      <section className="py-16 lg:py-[100px] bg-[#F9F6F6]">
         <div className="site-container">
           <div className="max-w-[758px] mx-auto text-center mb-10">
             <Reveal direction="up" delay={0.1}>
@@ -659,9 +659,9 @@ export const HomePage: React.FC = () => {
               {DOCTORS.slice(expertOffset, expertOffset + 6).map((doc) => (
                 <article
                   key={doc.slug}
-                  className="expert-team-card bg-white border border-[#59616B]/10 rounded-[12px] p-2.5 flex flex-col h-full shadow-[0_2px_10px_rgba(33,50,69,0.03)]"
+                  className="expert-team-card bg-white border border-[#555459]/10 rounded-[12px] p-2.5 flex flex-col h-full shadow-[0_2px_10px_rgba(43,42,46,0.03)]"
                 >
-                  <div className="expert-photo relative overflow-hidden rounded-[10px] aspect-[1/1.02] w-full shrink-0 bg-[#EDF4FB]">
+                  <div className="expert-photo relative overflow-hidden rounded-[10px] aspect-[1/1.02] w-full shrink-0 bg-[#FDF2F3]">
                     <Link to={`/doctors/${doc.slug}`} className="block w-full h-full">
                       <SafeImage
                         src={doc.image}
@@ -672,15 +672,15 @@ export const HomePage: React.FC = () => {
                   </div>
 
                   <div className="pt-3.5 pb-1.5 px-1.5">
-                    <h3 className="text-[16.5px] font-bold text-[#213245] leading-snug">
+                    <h3 className="text-[16.5px] font-bold text-[#2B2A2E] leading-snug">
                       <Link
                         to={`/doctors/${doc.slug}`}
-                        className="hover:text-[#025EC1] transition-colors"
+                        className="hover:text-[#C41E2E] transition-colors"
                       >
                         {doc.name}
                       </Link>
                     </h3>
-                    <span className="mt-1 block text-[12.5px] text-[#59616B] leading-snug">
+                    <span className="mt-1 block text-[12.5px] text-[#555459] leading-snug">
                       {doc.designation}
                     </span>
                   </div>
@@ -694,7 +694,7 @@ export const HomePage: React.FC = () => {
                   type="button"
                   onClick={prevExperts}
                   aria-label="Previous specialists"
-                  className="hidden xl:flex items-center justify-center w-10 h-10 rounded-full bg-white border border-[#025EC1]/30 text-[#025EC1] hover:bg-[#025EC1] hover:text-white shadow-md absolute top-1/2 -left-4 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer z-20"
+                  className="hidden xl:flex items-center justify-center w-10 h-10 rounded-full bg-white border border-[#C41E2E]/30 text-[#C41E2E] hover:bg-[#C41E2E] hover:text-white shadow-md absolute top-1/2 -left-4 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer z-20"
                 >
                   <ArrowLeft className="w-4 h-4" />
                 </button>
@@ -702,7 +702,7 @@ export const HomePage: React.FC = () => {
                   type="button"
                   onClick={nextExperts}
                   aria-label="Next specialists"
-                  className="hidden xl:flex items-center justify-center w-10 h-10 rounded-full bg-white border border-[#025EC1]/30 text-[#025EC1] hover:bg-[#025EC1] hover:text-white shadow-md absolute top-1/2 -right-4 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer z-20"
+                  className="hidden xl:flex items-center justify-center w-10 h-10 rounded-full bg-white border border-[#C41E2E]/30 text-[#C41E2E] hover:bg-[#C41E2E] hover:text-white shadow-md absolute top-1/2 -right-4 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer z-20"
                 >
                   <ArrowRight className="w-4 h-4" />
                 </button>
@@ -711,7 +711,7 @@ export const HomePage: React.FC = () => {
                     type="button"
                     onClick={prevExperts}
                     aria-label="Previous specialists"
-                    className="w-10 h-10 rounded-full bg-white border border-[#025EC1]/25 text-[#025EC1] hover:bg-[#025EC1] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                    className="w-10 h-10 rounded-full bg-white border border-[#C41E2E]/25 text-[#C41E2E] hover:bg-[#C41E2E] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
                   >
                     <ArrowLeft className="w-4 h-4" />
                   </button>
@@ -719,7 +719,7 @@ export const HomePage: React.FC = () => {
                     type="button"
                     onClick={nextExperts}
                     aria-label="Next specialists"
-                    className="w-10 h-10 rounded-full bg-white border border-[#025EC1]/25 text-[#025EC1] hover:bg-[#025EC1] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                    className="w-10 h-10 rounded-full bg-white border border-[#C41E2E]/25 text-[#C41E2E] hover:bg-[#C41E2E] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
                   >
                     <ArrowRight className="w-4 h-4" />
                   </button>
@@ -744,18 +744,18 @@ export const HomePage: React.FC = () => {
           {/* Social Feed Header Strip */}
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-5 mb-10 text-sm">
             <div className="flex items-center gap-3">
-              <div className="w-11 h-11 rounded-full border-2 border-[#025EC1]/25 bg-[#F5F9FE] text-[#025EC1] flex items-center justify-center font-extrabold text-sm shadow-xs">
+              <div className="w-11 h-11 rounded-full border-2 border-[#C41E2E]/25 bg-[#FEF7F7] text-[#C41E2E] flex items-center justify-center font-extrabold text-sm shadow-xs">
                 A
               </div>
-              <span className="font-bold text-[#213245] text-[15px]">aparnahospitaldeoghar</span>
+              <span className="font-bold text-[#2B2A2E] text-[15px]">aparnahospitaldeoghar</span>
             </div>
 
-            <div className="flex items-center gap-4 text-[#59616B] text-[13.5px]">
+            <div className="flex items-center gap-4 text-[#555459] text-[13.5px]">
               <span>
-                <strong className="font-bold text-[#213245] tabular-nums">634</strong> posts
+                <strong className="font-bold text-[#2B2A2E] tabular-nums">634</strong> posts
               </span>
               <span>
-                <strong className="font-bold text-[#213245] tabular-nums">8.3K</strong> followers
+                <strong className="font-bold text-[#2B2A2E] tabular-nums">8.3K</strong> followers
               </span>
             </div>
 
@@ -763,7 +763,7 @@ export const HomePage: React.FC = () => {
               href={CLINIC_INFO.socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#025EC1] hover:bg-[#0D6EFD] text-white text-[13px] font-semibold px-4 py-2 transition-colors shadow-xs"
+              className="inline-flex items-center gap-1.5 rounded-[8px] bg-[#C41E2E] hover:bg-[#D92B3A] text-white text-[13px] font-semibold px-4 py-2 transition-colors shadow-xs"
             >
               <Instagram className="w-3.5 h-3.5" aria-hidden="true" />
               <span>Follow</span>
@@ -777,7 +777,7 @@ export const HomePage: React.FC = () => {
                   type="button"
                   onClick={() => setActiveReel(reel)}
                   aria-label={`Watch educational video brief: ${reel.title}`}
-                  className="group relative w-full rounded-[14px] overflow-hidden text-left block aspect-[3/4] bg-[#213245] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#025EC1] shadow-[0_6px_22px_rgba(33,50,69,0.08)]"
+                  className="group relative w-full rounded-[14px] overflow-hidden text-left block aspect-[3/4] bg-[#2B2A2E] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C41E2E] shadow-[0_6px_22px_rgba(43,42,46,0.08)]"
                 >
                   <SafeImage
                     src={reel.image}
@@ -796,7 +796,7 @@ export const HomePage: React.FC = () => {
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[50px] h-[50px] flex items-center justify-center z-10 opacity-85 group-hover:opacity-100 transition-opacity">
                     <span className="reel-pulse-ring" aria-hidden="true" />
                     <span className="reel-pulse-ring delay" aria-hidden="true" />
-                    <span className="relative z-10 w-[46px] h-[46px] rounded-full bg-white/95 text-[#025EC1] group-hover:bg-[#025EC1] group-hover:text-white flex items-center justify-center shadow-lg transition-colors duration-300">
+                    <span className="relative z-10 w-[46px] h-[46px] rounded-full bg-white/95 text-[#C41E2E] group-hover:bg-[#C41E2E] group-hover:text-white flex items-center justify-center shadow-lg transition-colors duration-300">
                       <Play className="w-4 h-4 ml-0.5 fill-current" />
                     </span>
                   </div>
@@ -809,7 +809,7 @@ export const HomePage: React.FC = () => {
                     <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-white/15">
                       <div className="flex items-center gap-2 min-w-0">
                         <span
-                          className="w-7 h-7 rounded-full bg-white text-[#025EC1] font-extrabold text-[11px] flex items-center justify-center shrink-0"
+                          className="w-7 h-7 rounded-full bg-white text-[#C41E2E] font-extrabold text-[11px] flex items-center justify-center shrink-0"
                           aria-hidden="true"
                         >
                           A
@@ -847,18 +847,18 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-6 gap-4 sm:gap-5">
             {ACHIEVEMENT_SLIDES.slice(0, 6).map((ach) => (
               <div key={ach.id} className="group">
-                <div className="aspect-square w-full rounded-[14px] bg-[#F5F9FE] border border-[#025EC1]/10 p-4 sm:p-5 flex flex-col items-center justify-center text-center transition-all duration-300 group-hover:-translate-y-1.5 group-hover:shadow-[0_8px_25px_rgba(0,0,0,0.08)]">
-                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-b from-[#FFFFFF] to-[#EDF4FB] border border-[#025EC1]/20 text-[#025EC1] flex flex-col items-center justify-center shadow-xs mb-2.5">
-                    <Award className="w-7 h-7 sm:w-9 sm:h-9 text-[#025EC1]" strokeWidth={1.6} />
-                    <span className="mt-1 text-[10px] font-extrabold tracking-widest uppercase text-[#213245]">
+                <div className="aspect-square w-full rounded-[14px] bg-[#FEF7F7] border border-[#C41E2E]/10 p-4 sm:p-5 flex flex-col items-center justify-center text-center transition-all duration-300 group-hover:-translate-y-1.5 group-hover:shadow-[0_8px_25px_rgba(0,0,0,0.08)]">
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-b from-[#FFFFFF] to-[#FDF2F3] border border-[#C41E2E]/20 text-[#C41E2E] flex flex-col items-center justify-center shadow-xs mb-2.5">
+                    <Award className="w-7 h-7 sm:w-9 sm:h-9 text-[#C41E2E]" strokeWidth={1.6} />
+                    <span className="mt-1 text-[10px] font-extrabold tracking-widest uppercase text-[#2B2A2E]">
                       {ach.badge}
                     </span>
                   </div>
-                  <span className="text-[13px] font-bold text-[#025EC1] tabular-nums">
+                  <span className="text-[13px] font-bold text-[#C41E2E] tabular-nums">
                     {ach.year}
                   </span>
                 </div>
-                <p className="mt-2.5 text-[12px] font-semibold text-[#213245] leading-[1.35] text-center">
+                <p className="mt-2.5 text-[12px] font-semibold text-[#2B2A2E] leading-[1.35] text-center">
                   {ach.title}
                 </p>
               </div>
@@ -915,7 +915,7 @@ export const HomePage: React.FC = () => {
                           className="w-full h-full object-cover"
                         />
                       </div>
-                      <span className="mt-2 inline-block px-2.5 py-1 rounded-full bg-[#012042]/90 border border-white/15 text-[11px] font-semibold text-white/95 leading-tight line-clamp-1 group-hover:text-[#9EC5FE]">
+                      <span className="mt-2 inline-block px-2.5 py-1 rounded-full bg-[#012042]/90 border border-white/15 text-[11px] font-semibold text-white/95 leading-tight line-clamp-1 group-hover:text-[#FFD1D6]">
                         {machine.shortLabel}
                       </span>
                     </Link>
@@ -942,7 +942,7 @@ export const HomePage: React.FC = () => {
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <span className="text-[11px] font-bold text-[#9EC5FE] uppercase">{machine.category}</span>
+                <span className="text-[11px] font-bold text-[#FFD1D6] uppercase">{machine.category}</span>
                 <p className="mt-1 text-sm font-bold text-white leading-snug">
                   {machine.shortLabel}
                 </p>
@@ -977,9 +977,9 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Google Reviews Rating Summary Strip (matches live reference widget) */}
-          <div className="bg-[#F4F5F7] rounded-[12px] px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-4 mb-6 border border-black/[0.04]">
+          <div className="bg-[#F9F6F6] rounded-[12px] px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-4 mb-6 border border-black/[0.04]">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="inline-flex items-center gap-2 font-bold text-[#213245] text-[15px]">
+              <span className="inline-flex items-center gap-2 font-bold text-[#2B2A2E] text-[15px]">
                 <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
                   <path
                     fill="#4285F4"
@@ -1007,16 +1007,16 @@ export const HomePage: React.FC = () => {
                 ))}
               </div>
 
-              <span className="text-sm font-bold text-[#213245] tabular-nums">4.7</span>
+              <span className="text-sm font-bold text-[#2B2A2E] tabular-nums">4.7</span>
               <span className="text-black/20">|</span>
-              <span className="text-sm font-medium text-[#59616B] tabular-nums">
+              <span className="text-sm font-medium text-[#555459] tabular-nums">
                 3,807 reviews
               </span>
             </div>
 
             <Link
               to="/contact"
-              className="inline-flex items-center justify-center rounded-[8px] bg-white border border-black/15 px-4 py-2 text-[13px] font-semibold text-[#213245] hover:border-[#025EC1] hover:text-[#025EC1] transition-colors shadow-2xs"
+              className="inline-flex items-center justify-center rounded-[8px] bg-white border border-black/15 px-4 py-2 text-[13px] font-semibold text-[#2B2A2E] hover:border-[#C41E2E] hover:text-[#C41E2E] transition-colors shadow-2xs"
             >
               Write a review
             </Link>
@@ -1028,7 +1028,7 @@ export const HomePage: React.FC = () => {
               type="button"
               onClick={prevReviews}
               aria-label="Previous patient reviews"
-              className="hidden lg:flex items-center justify-center w-9 h-9 rounded-full bg-white border border-black/10 text-[#213245] hover:border-[#025EC1] hover:text-[#025EC1] shadow-md absolute top-1/2 -left-4 -translate-y-1/2 z-10 cursor-pointer transition-colors"
+              className="hidden lg:flex items-center justify-center w-9 h-9 rounded-full bg-white border border-black/10 text-[#2B2A2E] hover:border-[#C41E2E] hover:text-[#C41E2E] shadow-md absolute top-1/2 -left-4 -translate-y-1/2 z-10 cursor-pointer transition-colors"
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
@@ -1040,14 +1040,14 @@ export const HomePage: React.FC = () => {
                 return (
                   <article
                     key={item.id}
-                    className="h-full bg-[#F4F5F7] border border-black/[0.04] rounded-[12px] p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:shadow-sm"
+                    className="h-full bg-[#F9F6F6] border border-black/[0.04] rounded-[12px] p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:shadow-sm"
                   >
                     <div>
                       <div className="flex items-center gap-3 mb-3">
                         <div className="relative shrink-0">
                           <span
                             className="w-10 h-10 rounded-full text-white font-bold text-sm flex items-center justify-center"
-                            style={{ backgroundColor: item.avatarBg || '#025EC1' }}
+                            style={{ backgroundColor: item.avatarBg || '#C41E2E' }}
                           >
                             {initial}
                           </span>
@@ -1059,10 +1059,10 @@ export const HomePage: React.FC = () => {
                           </span>
                         </div>
                         <div className="min-w-0">
-                          <p className="font-bold text-[#213245] text-[14.5px] leading-snug truncate">
+                          <p className="font-bold text-[#2B2A2E] text-[14.5px] leading-snug truncate">
                             {item.patientName}
                           </p>
-                          <p className="text-[11.5px] text-[#59616B]">
+                          <p className="text-[11.5px] text-[#555459]">
                             {item.timeAgo || 'Verified Patient'}
                           </p>
                         </div>
@@ -1075,7 +1075,7 @@ export const HomePage: React.FC = () => {
                       </div>
 
                       <p
-                        className={`text-[13.5px] leading-[1.58] text-[#213245] ${
+                        className={`text-[13.5px] leading-[1.58] text-[#2B2A2E] ${
                           isExpanded ? '' : 'line-clamp-4'
                         }`}
                       >
@@ -1089,11 +1089,11 @@ export const HomePage: React.FC = () => {
                         onClick={() =>
                           setExpandedReviewId(isExpanded ? null : item.id)
                         }
-                        className="text-xs font-medium text-[#59616B] hover:text-[#025EC1] cursor-pointer"
+                        className="text-xs font-medium text-[#555459] hover:text-[#C41E2E] cursor-pointer"
                       >
                         {isExpanded ? 'Show less' : 'Read more'}
                       </button>
-                      <span className="text-[11px] font-medium text-[#59616B] truncate">
+                      <span className="text-[11px] font-medium text-[#555459] truncate">
                         {item.doctorName}
                       </span>
                     </div>
@@ -1106,7 +1106,7 @@ export const HomePage: React.FC = () => {
               type="button"
               onClick={nextReviews}
               aria-label="Next patient reviews"
-              className="hidden lg:flex items-center justify-center w-9 h-9 rounded-full bg-white border border-black/10 text-[#213245] hover:border-[#025EC1] hover:text-[#025EC1] shadow-md absolute top-1/2 -right-4 -translate-y-1/2 z-10 cursor-pointer transition-colors"
+              className="hidden lg:flex items-center justify-center w-9 h-9 rounded-full bg-white border border-black/10 text-[#2B2A2E] hover:border-[#C41E2E] hover:text-[#C41E2E] shadow-md absolute top-1/2 -right-4 -translate-y-1/2 z-10 cursor-pointer transition-colors"
             >
               <ChevronRight className="w-4 h-4" />
             </button>
@@ -1116,7 +1116,7 @@ export const HomePage: React.FC = () => {
                 type="button"
                 onClick={prevReviews}
                 aria-label="Previous patient reviews"
-                className="w-10 h-10 rounded-full bg-white border border-black/15 text-[#213245] hover:border-[#025EC1] hover:text-[#025EC1] flex items-center justify-center cursor-pointer transition-colors"
+                className="w-10 h-10 rounded-full bg-white border border-black/15 text-[#2B2A2E] hover:border-[#C41E2E] hover:text-[#C41E2E] flex items-center justify-center cursor-pointer transition-colors"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
@@ -1124,7 +1124,7 @@ export const HomePage: React.FC = () => {
                 type="button"
                 onClick={nextReviews}
                 aria-label="Next patient reviews"
-                className="w-10 h-10 rounded-full bg-white border border-black/15 text-[#213245] hover:border-[#025EC1] hover:text-[#025EC1] flex items-center justify-center cursor-pointer transition-colors"
+                className="w-10 h-10 rounded-full bg-white border border-black/15 text-[#2B2A2E] hover:border-[#C41E2E] hover:text-[#C41E2E] flex items-center justify-center cursor-pointer transition-colors"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>
@@ -1243,21 +1243,21 @@ export const HomePage: React.FC = () => {
                         >
                           <span
                             className={`sm:hidden text-xs font-bold tabular-nums block mb-1 ${
-                              isActive ? 'text-[#025EC1]' : 'text-[#9EC5FE]'
+                              isActive ? 'text-[#C41E2E]' : 'text-[#FFD1D6]'
                             }`}
                           >
                             {step.step}
                           </span>
                           <h3
                             className={`text-[18px] font-bold leading-snug transition-colors ${
-                              isActive ? 'text-[#213245]' : 'text-white'
+                              isActive ? 'text-[#2B2A2E]' : 'text-white'
                             }`}
                           >
                             {step.title}
                           </h3>
                           <p
                             className={`mt-1.5 text-[14.5px] leading-relaxed transition-colors ${
-                              isActive ? 'text-[#59616B]' : 'text-white/80'
+                              isActive ? 'text-[#555459]' : 'text-white/80'
                             }`}
                           >
                             {step.description}
@@ -1293,7 +1293,7 @@ export const HomePage: React.FC = () => {
             {/* Left Featured Blog Card */}
             {featuredArticle && (
               <div className="lg:col-span-6">
-                <article className="group h-full bg-[#59616B]/[0.04] border border-[#213245]/[0.05] rounded-[22px] p-5 flex flex-col">
+                <article className="group h-full bg-[#555459]/[0.04] border border-[#2B2A2E]/[0.05] rounded-[22px] p-5 flex flex-col">
                   <Link
                     to={`/blog/${featuredArticle.slug}`}
                     className="block h-[260px] sm:h-[360px] lg:h-[400px] rounded-[16px] overflow-hidden bg-[#c7c7c7]"
@@ -1306,16 +1306,16 @@ export const HomePage: React.FC = () => {
                   </Link>
 
                   <div className="pt-6 px-2 sm:px-3 pb-2 flex flex-col flex-1">
-                    <div className="flex flex-wrap items-center gap-2 text-sm font-medium text-[#59616B] mb-4">
-                      <span className="font-semibold text-[#025EC1]">{featuredArticle.category}</span>
+                    <div className="flex flex-wrap items-center gap-2 text-sm font-medium text-[#555459] mb-4">
+                      <span className="font-semibold text-[#C41E2E]">{featuredArticle.category}</span>
                       <span aria-hidden="true">·</span>
                       <span>By {featuredArticle.authorName}</span>
                     </div>
 
-                    <h3 className="text-2xl sm:text-[30px] font-extrabold text-[#213245] leading-[1.25] tracking-[-0.02em]">
+                    <h3 className="text-2xl sm:text-[30px] font-extrabold text-[#2B2A2E] leading-[1.25] tracking-[-0.02em]">
                       <Link
                         to={`/blog/${featuredArticle.slug}`}
-                        className="hover:text-[#025EC1] transition-colors"
+                        className="hover:text-[#C41E2E] transition-colors"
                       >
                         {featuredArticle.title}
                       </Link>
@@ -1346,7 +1346,7 @@ export const HomePage: React.FC = () => {
               {secondaryArticles.map((post) => (
                 <article
                   key={post.slug}
-                  className="group bg-[#59616B]/[0.04] border border-[#213245]/[0.05] rounded-[12px] p-5 sm:p-6 flex flex-col sm:flex-row items-center gap-6"
+                  className="group bg-[#555459]/[0.04] border border-[#2B2A2E]/[0.05] rounded-[12px] p-5 sm:p-6 flex flex-col sm:flex-row items-center gap-6"
                 >
                   <Link
                     to={`/blog/${post.slug}`}
@@ -1360,16 +1360,16 @@ export const HomePage: React.FC = () => {
                   </Link>
 
                   <div className="flex-1 min-w-0">
-                    <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-medium text-[#59616B] mb-2.5">
-                      <span className="font-semibold text-[#025EC1]">{post.category}</span>
+                    <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-medium text-[#555459] mb-2.5">
+                      <span className="font-semibold text-[#C41E2E]">{post.category}</span>
                       <span aria-hidden="true">·</span>
                       <span>By {post.authorName}</span>
                     </div>
 
-                    <h3 className="text-[20px] sm:text-[22px] font-bold text-[#213245] leading-[1.35] tracking-[-0.02em]">
+                    <h3 className="text-[20px] sm:text-[22px] font-bold text-[#2B2A2E] leading-[1.35] tracking-[-0.02em]">
                       <Link
                         to={`/blog/${post.slug}`}
-                        className="hover:text-[#025EC1] transition-colors"
+                        className="hover:text-[#C41E2E] transition-colors"
                       >
                         {post.title}
                       </Link>
@@ -1399,11 +1399,11 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* ============================================================
-          SECTION 12: CTA BANNER (OVERLAPPING #F5F9FE FOOTER BACKDROP)
+          SECTION 12: CTA BANNER (OVERLAPPING #FEF7F7 FOOTER BACKDROP)
       ============================================================ */}
       <section className="cta-half-backdrop">
         <div className="site-container">
-          <div className="bg-[#025EC1] rounded-[22px] py-12 sm:py-[54px] px-6 text-center relative overflow-hidden">
+          <div className="bg-[#C41E2E] rounded-[22px] py-12 sm:py-[54px] px-6 text-center relative overflow-hidden">
             <div
               className="absolute inset-0 opacity-15 pointer-events-none"
               style={{
@@ -1440,14 +1440,14 @@ export const HomePage: React.FC = () => {
           role="dialog"
           aria-modal="true"
           aria-label={activeReel.title}
-          className="fixed inset-0 z-[95] flex items-center justify-center p-4 bg-[#213245]/70 backdrop-blur-sm"
+          className="fixed inset-0 z-[95] flex items-center justify-center p-4 bg-[#2B2A2E]/70 backdrop-blur-sm"
           onClick={() => setActiveReel(null)}
         >
           <div
             className="bg-white rounded-[22px] max-w-2xl w-full overflow-hidden shadow-2xl border border-black/10"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="relative h-56 sm:h-64 bg-[#01264D]">
+            <div className="relative h-56 sm:h-64 bg-[#5A0C14]">
               <SafeImage
                 src={activeReel.image}
                 alt={activeReel.title}
@@ -1457,19 +1457,19 @@ export const HomePage: React.FC = () => {
                 className="absolute inset-0"
                 style={{
                   background:
-                    'linear-gradient(180deg, rgba(1,38,77,0.2) 0%, rgba(1,38,77,0.92) 100%)',
+                    'linear-gradient(180deg, rgba(90,12,20,0.2) 0%, rgba(90,12,20,0.92) 100%)',
                 }}
               />
               <button
                 type="button"
                 onClick={() => setActiveReel(null)}
                 aria-label="Close video brief"
-                className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white text-[#213245] hover:bg-[#025EC1] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white text-[#2B2A2E] hover:bg-[#C41E2E] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
               <div className="absolute bottom-5 left-6 right-6 text-white">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#9EC5FE]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#FFD1D6]">
                   {activeReel.category} · {activeReel.duration} · {activeReel.doctor}
                 </p>
                 <h3 className="mt-1 text-xl sm:text-2xl font-bold leading-snug text-white">

@@ -40,22 +40,22 @@ export const ResearchPage: React.FC = () => {
           {/* Research Pillars */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="card-surface p-7">
-              <FlaskConical className="w-7 h-7 text-[#025EC1] mb-4" aria-hidden="true" />
-              <h2 className="text-xl font-bold text-[#213245]">Prospective Outcome Registries</h2>
+              <FlaskConical className="w-7 h-7 text-[#C41E2E] mb-4" aria-hidden="true" />
+              <h2 className="text-xl font-bold text-[#2B2A2E]">Prospective Outcome Registries</h2>
               <p className="body-copy mt-2.5">
                 Structured long-term tracking of pain scores, neurological recovery, and functional mobility across conservative and surgical cohorts.
               </p>
             </div>
             <div className="card-surface p-7">
-              <ShieldCheck className="w-7 h-7 text-[#025EC1] mb-4" aria-hidden="true" />
-              <h2 className="text-xl font-bold text-[#213245]">Institutional Ethics Committee</h2>
+              <ShieldCheck className="w-7 h-7 text-[#C41E2E] mb-4" aria-hidden="true" />
+              <h2 className="text-xl font-bold text-[#2B2A2E]">Institutional Ethics Committee</h2>
               <p className="body-copy mt-2.5">
                 Every clinical trial and retrospective audit operates under formal ethical oversight prioritizing patient safety and informed consent.
               </p>
             </div>
             <div className="card-surface p-7">
-              <Globe2 className="w-7 h-7 text-[#025EC1] mb-4" aria-hidden="true" />
-              <h2 className="text-xl font-bold text-[#213245]">Global Society Collaborations</h2>
+              <Globe2 className="w-7 h-7 text-[#C41E2E] mb-4" aria-hidden="true" />
+              <h2 className="text-xl font-bold text-[#2B2A2E]">Global Society Collaborations</h2>
               <p className="body-copy mt-2.5">
                 Active surgical and maternity outcome audits led by Dr. Vijay Kumar (FMAS, FIAGES) and Dr. Bina Kumari (DGO).
               </p>
@@ -66,7 +66,7 @@ export const ResearchPage: React.FC = () => {
           <div>
             <div className="flex flex-col xl:flex-row xl:items-end justify-between gap-4 mb-8">
               <div>
-                <p className="text-sm font-bold text-[#025EC1] mb-1">Scientific Contributions</p>
+                <p className="text-sm font-bold text-[#C41E2E] mb-1">Scientific Contributions</p>
                 <h2 className="heading-section">Selected Peer-Reviewed Publications</h2>
               </div>
               <div className="flex flex-wrap gap-2" role="tablist">
@@ -79,8 +79,8 @@ export const ResearchPage: React.FC = () => {
                     onClick={() => setSelectedCat(cat)}
                     className={`px-3.5 py-2 rounded-[50px] text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
                       selectedCat === cat
-                        ? 'bg-[#025EC1] text-white'
-                        : 'bg-[#F5F9FE] text-[#213245] hover:bg-[#EAF2FD]'
+                        ? 'bg-[#C41E2E] text-white'
+                        : 'bg-[#FEF7F7] text-[#2B2A2E] hover:bg-[#EAF2FD]'
                     }`}
                   >
                     {cat}
@@ -93,31 +93,31 @@ export const ResearchPage: React.FC = () => {
               {publications.map((pub) => (
                 <article
                   key={pub.title}
-                  className="rounded-[12px] border border-black/8 bg-white p-6 shadow-[0_2px_12px_rgba(33,50,69,0.05)] flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                  className="rounded-[12px] border border-black/8 bg-white p-6 shadow-[0_2px_12px_rgba(43,42,46,0.05)] flex flex-col sm:flex-row sm:items-center justify-between gap-4"
                 >
                   <div className="space-y-1.5">
-                    <p className="text-xs font-bold text-[#025EC1]">
+                    <p className="text-xs font-bold text-[#C41E2E]">
                       {pub.category} · {pub.journal} · <span className="tabular-nums">{pub.year}</span>
                     </p>
-                    <h3 className="text-lg font-bold text-[#213245]">{pub.title}</h3>
-                    <p className="text-sm text-[#59616B]">Authors: {pub.authors}</p>
+                    <h3 className="text-lg font-bold text-[#2B2A2E]">{pub.title}</h3>
+                    <p className="text-sm text-[#555459]">Authors: {pub.authors}</p>
                   </div>
-                  <BookOpen className="w-6 h-6 text-[#025EC1]/60 shrink-0 hidden sm:block" aria-hidden="true" />
+                  <BookOpen className="w-6 h-6 text-[#C41E2E]/60 shrink-0 hidden sm:block" aria-hidden="true" />
                 </article>
               ))}
             </div>
           </div>
 
           {/* Global Societies */}
-          <div className="rounded-[12px] bg-[#F5F9FE] p-8 border border-[#025EC1]/12">
-            <h2 className="text-2xl font-bold text-[#213245] mb-5">
+          <div className="rounded-[12px] bg-[#FEF7F7] p-8 border border-[#C41E2E]/12">
+            <h2 className="text-2xl font-bold text-[#2B2A2E] mb-5">
               Academic Affiliations &amp; Research Partners
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
               {ACCREDITATIONS.map((acc) => (
                 <div key={acc.code} className="bg-white rounded-[12px] p-5 border border-black/6">
-                  <p className="text-base font-extrabold text-[#025EC1]">{acc.code}</p>
-                  <p className="mt-1 text-sm font-bold text-[#213245]">{acc.title}</p>
+                  <p className="text-base font-extrabold text-[#C41E2E]">{acc.code}</p>
+                  <p className="mt-1 text-sm font-bold text-[#2B2A2E]">{acc.title}</p>
                 </div>
               ))}
             </div>

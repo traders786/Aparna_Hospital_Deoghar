@@ -83,14 +83,14 @@ export const PatientServicesPage: React.FC = () => {
               const Icon = srv.icon;
               return (
                 <article key={srv.title} className="card-surface p-7 flex flex-col h-full">
-                  <div className="w-12 h-12 rounded-[12px] bg-[#F5F9FE] text-[#025EC1] flex items-center justify-center mb-5">
+                  <div className="w-12 h-12 rounded-[12px] bg-[#FEF7F7] text-[#C41E2E] flex items-center justify-center mb-5">
                     <Icon className="w-6 h-6" aria-hidden="true" />
                   </div>
-                  <h2 className="text-xl font-bold text-[#213245]">{srv.title}</h2>
+                  <h2 className="text-xl font-bold text-[#2B2A2E]">{srv.title}</h2>
                   <p className="body-copy mt-3 flex-1">{srv.description}</p>
                   <Link
                     to={srv.link}
-                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#025EC1] hover:underline"
+                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#C41E2E] hover:underline"
                   >
                     <span>{srv.linkLabel}</span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -100,10 +100,10 @@ export const PatientServicesPage: React.FC = () => {
             })}
           </div>
 
-          <div className="mt-14 rounded-[12px] bg-[#F5F9FE] p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border border-[#025EC1]/12">
+          <div className="mt-14 rounded-[12px] bg-[#FEF7F7] p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border border-[#C41E2E]/12">
             <div>
-              <h3 className="text-2xl font-bold text-[#213245]">Have Questions About Admissions or Diagnostics?</h3>
-              <p className="mt-1.5 text-[#59616B]">
+              <h3 className="text-2xl font-bold text-[#2B2A2E]">Have Questions About Admissions or Diagnostics?</h3>
+              <p className="mt-1.5 text-[#555459]">
                 Browse our patient FAQs or connect directly with our clinic reception desk.
               </p>
             </div>

@@ -51,7 +51,7 @@ export const AppointmentPage: React.FC<AppointmentPageProps> = ({ mode = 'in-per
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-8">
               <div className="card-surface p-7 sm:p-9">
-                <h2 className="text-2xl font-bold text-[#213245] mb-2">
+                <h2 className="text-2xl font-bold text-[#2B2A2E] mb-2">
                   {isTelemedicine
                     ? 'Request a Video Teleconsultation Slot'
                     : 'Patient Appointment Request Form'}
@@ -69,58 +69,58 @@ export const AppointmentPage: React.FC<AppointmentPageProps> = ({ mode = 'in-per
             </div>
 
             <div className="lg:col-span-4 space-y-6">
-              <div className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/12 p-6 space-y-4">
-                <div className="flex items-center gap-2.5 text-[#025EC1]">
+              <div className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/12 p-6 space-y-4">
+                <div className="flex items-center gap-2.5 text-[#C41E2E]">
                   <Video className="w-5 h-5" aria-hidden="true" />
-                  <h3 className="text-lg font-bold text-[#213245]">
+                  <h3 className="text-lg font-bold text-[#2B2A2E]">
                     How Telemedicine Works
                   </h3>
                 </div>
-                <ol className="space-y-3 text-sm text-[#59616B]">
+                <ol className="space-y-3 text-sm text-[#555459]">
                   <li>
-                    <strong className="text-[#213245]">1. Submit Request:</strong> Choose Video Telemedicine and preferred date/time.
+                    <strong className="text-[#2B2A2E]">1. Submit Request:</strong> Choose Video Telemedicine and preferred date/time.
                   </li>
                   <li>
-                    <strong className="text-[#213245]">2. Share Prior Reports:</strong> Keep your ultrasound, X-ray, or lab reports ready for doctor review.
+                    <strong className="text-[#2B2A2E]">2. Share Prior Reports:</strong> Keep your ultrasound, X-ray, or lab reports ready for doctor review.
                   </li>
                   <li>
-                    <strong className="text-[#213245]">3. Video Review:</strong> Discuss diagnosis, maternity planning, or laparoscopic surgical options directly with our specialist.
+                    <strong className="text-[#2B2A2E]">3. Video Review:</strong> Discuss diagnosis, maternity planning, or laparoscopic surgical options directly with our specialist.
                   </li>
                 </ol>
               </div>
 
               <div className="card-surface p-6 space-y-4">
                 <div className="flex items-start gap-3">
-                  <FileText className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <FileText className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <h4 className="text-sm font-bold text-[#213245]">Prepare for Your Visit</h4>
-                    <p className="text-xs text-[#59616B] mt-1 leading-relaxed">
+                    <h4 className="text-sm font-bold text-[#2B2A2E]">Prepare for Your Visit</h4>
+                    <p className="text-xs text-[#555459] mt-1 leading-relaxed">
                       Keep recent ultrasound, X-ray, blood test reports, and current prescriptions ready.
                     </p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Clock className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Clock className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <h4 className="text-sm font-bold text-[#213245]">Clinic Helplines</h4>
-                    <p className="text-xs text-[#59616B] mt-1 leading-relaxed">
+                    <h4 className="text-sm font-bold text-[#2B2A2E]">Clinic Helplines</h4>
+                    <p className="text-xs text-[#555459] mt-1 leading-relaxed">
                       OPD (Bajla Chowk):{' '}
-                      <a href={CLINIC_INFO.phoneHref} className="font-bold text-[#025EC1] tabular-nums">
+                      <a href={CLINIC_INFO.phoneHref} className="font-bold text-[#C41E2E] tabular-nums">
                         {CLINIC_INFO.phone}
                       </a>
                       <br />
                       24x7 Emergency:{' '}
-                      <a href={CLINIC_INFO.secondaryPhoneHref} className="font-bold text-[#025EC1] tabular-nums">
+                      <a href={CLINIC_INFO.secondaryPhoneHref} className="font-bold text-[#C41E2E] tabular-nums">
                         {CLINIC_INFO.secondaryPhone}
                       </a>
                     </p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <ShieldCheck className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <ShieldCheck className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <h4 className="text-sm font-bold text-[#213245]">24×7 Emergency &amp; Affordable Care</h4>
-                    <p className="text-xs text-[#59616B] mt-1 leading-relaxed">
+                    <h4 className="text-sm font-bold text-[#2B2A2E]">24×7 Emergency &amp; Affordable Care</h4>
+                    <p className="text-xs text-[#555459] mt-1 leading-relaxed">
                       24-hour in-house medicine, dedicated labour room, Modular OT, and easy, affordable billing.
                     </p>
                   </div>

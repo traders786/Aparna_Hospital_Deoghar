@@ -9,10 +9,10 @@ export const NotFoundPage: React.FC = () => {
   });
 
   return (
-    <section className="py-24 bg-[#F5F9FE]">
+    <section className="py-24 bg-[#FEF7F7]">
       <div className="site-container">
         <div className="max-w-[720px] mx-auto text-center space-y-5">
-          <p className="text-sm font-bold text-[#025EC1]">404 · Page Not Found</p>
+          <p className="text-sm font-bold text-[#C41E2E]">404 · Page Not Found</p>
           <h1 className="heading-section">We Could Not Find That Page</h1>
           <p className="body-copy">
             The page you requested may have moved. You can return to the Aparna Multi Speciality Hospital homepage, explore our doctors and services, or schedule an appointment.

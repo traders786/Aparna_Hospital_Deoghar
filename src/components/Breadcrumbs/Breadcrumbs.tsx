@@ -20,7 +20,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, light = false }
           <Link
             to="/"
             className={`transition-colors ${
-              light ? 'text-white/80 hover:text-white' : 'text-[#59616B] hover:text-[#025EC1]'
+              light ? 'text-white/80 hover:text-white' : 'text-[#555459] hover:text-[#C41E2E]'
             }`}
           >
             Home
@@ -31,14 +31,14 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, light = false }
           return (
             <li key={`${item.label}-${idx}`} className="flex items-center gap-1.5">
               <ChevronRight
-                className={`w-4 h-4 shrink-0 ${light ? 'text-white/60' : 'text-[#59616B]/60'}`}
+                className={`w-4 h-4 shrink-0 ${light ? 'text-white/60' : 'text-[#555459]/60'}`}
                 aria-hidden="true"
               />
               {item.to && !isLast ? (
                 <Link
                   to={item.to}
                   className={`transition-colors ${
-                    light ? 'text-white/80 hover:text-white' : 'text-[#59616B] hover:text-[#025EC1]'
+                    light ? 'text-white/80 hover:text-white' : 'text-[#555459] hover:text-[#C41E2E]'
                   }`}
                 >
                   {item.label}
@@ -46,7 +46,7 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, light = false }
               ) : (
                 <span
                   aria-current={isLast ? 'page' : undefined}
-                  className={light ? 'text-white font-semibold' : 'text-[#025EC1] font-semibold'}
+                  className={light ? 'text-white font-semibold' : 'text-[#C41E2E] font-semibold'}
                 >
                   {item.label}
                 </span>

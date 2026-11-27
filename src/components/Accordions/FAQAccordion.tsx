@@ -43,7 +43,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
         return (
           <div
             key={itemKey}
-            className="rounded-[12px] border border-black/8 bg-white shadow-[0_2px_12px_rgba(33,50,69,0.05)] overflow-hidden transition-colors"
+            className="rounded-[12px] border border-black/8 bg-white shadow-[0_2px_12px_rgba(43,42,46,0.05)] overflow-hidden transition-colors"
           >
             <button
               id={buttonId}
@@ -51,20 +51,20 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
               aria-expanded={isOpen}
               aria-controls={panelId}
               onClick={() => toggleKey(itemKey)}
-              className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer hover:bg-[#F5F9FE]/60 transition-colors"
+              className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer hover:bg-[#FEF7F7]/60 transition-colors"
             >
               <div>
                 {item.category && (
-                  <span className="block text-xs font-semibold text-[#025EC1] mb-1">
+                  <span className="block text-xs font-semibold text-[#C41E2E] mb-1">
                     {item.category}
                   </span>
                 )}
-                <span className="text-base sm:text-[17px] font-bold text-[#213245]">
+                <span className="text-base sm:text-[17px] font-bold text-[#2B2A2E]">
                   {item.question}
                 </span>
               </div>
               <ChevronDown
-                className={`w-5 h-5 text-[#025EC1] shrink-0 transition-transform duration-300 ${
+                className={`w-5 h-5 text-[#C41E2E] shrink-0 transition-transform duration-300 ${
                   isOpen ? 'rotate-180' : ''
                 }`}
                 aria-hidden="true"
@@ -76,7 +76,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
                 id={panelId}
                 role="region"
                 aria-labelledby={buttonId}
-                className="px-6 pb-5 pt-1 text-[15px] leading-relaxed text-[#59616B] border-t border-black/5"
+                className="px-6 pb-5 pt-1 text-[15px] leading-relaxed text-[#555459] border-t border-black/5"
               >
                 {item.answer}
               </div>

@@ -49,7 +49,7 @@ export const DoctorDetailPage: React.FC = () => {
         <div className="site-container">
           <Link
             to="/doctors"
-            className="inline-flex items-center gap-2 text-sm font-bold text-[#025EC1] hover:underline mb-8"
+            className="inline-flex items-center gap-2 text-sm font-bold text-[#C41E2E] hover:underline mb-8"
           >
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             <span>All Hospital Doctors</span>
@@ -57,7 +57,7 @@ export const DoctorDetailPage: React.FC = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-4 space-y-6">
-              <div className="rounded-[12px] overflow-hidden shadow-[0_2px_12px_rgba(33,50,69,0.08)] border border-black/8 aspect-[4/3] bg-[#F5F9FE]">
+              <div className="rounded-[12px] overflow-hidden shadow-[0_2px_12px_rgba(43,42,46,0.08)] border border-black/8 aspect-[4/3] bg-[#FEF7F7]">
                 <SafeImage
                   src={doctor.image}
                   alt={doctor.name}
@@ -65,19 +65,19 @@ export const DoctorDetailPage: React.FC = () => {
                 />
               </div>
 
-              <div className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/12 p-6 space-y-4">
+              <div className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/12 p-6 space-y-4">
                 <div className="flex items-start gap-3">
-                  <Clock className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Clock className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="text-xs font-bold text-[#213245]">OPD Schedule</p>
-                    <p className="text-sm text-[#59616B] mt-0.5">{doctor.consultationDays}</p>
+                    <p className="text-xs font-bold text-[#2B2A2E]">OPD Schedule</p>
+                    <p className="text-sm text-[#555459] mt-0.5">{doctor.consultationDays}</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <Languages className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Languages className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <p className="text-xs font-bold text-[#213245]">Languages Spoken</p>
-                    <p className="text-sm text-[#59616B] mt-0.5">{doctor.languages.join(', ')}</p>
+                    <p className="text-xs font-bold text-[#2B2A2E]">Languages Spoken</p>
+                    <p className="text-sm text-[#555459] mt-0.5">{doctor.languages.join(', ')}</p>
                   </div>
                 </div>
 
@@ -108,11 +108,11 @@ export const DoctorDetailPage: React.FC = () => {
               </div>
 
               <div className="rounded-[12px] border border-black/8 p-6 sm:p-7">
-                <h3 className="text-xl font-bold text-[#213245]">Clinical Focus Areas</h3>
+                <h3 className="text-xl font-bold text-[#2B2A2E]">Clinical Focus Areas</h3>
                 <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {doctor.focusAreas.map((area) => (
-                    <li key={area} className="flex items-start gap-2.5 text-[15px] font-medium text-[#213245]">
-                      <CheckCircle2 className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                    <li key={area} className="flex items-start gap-2.5 text-[15px] font-medium text-[#2B2A2E]">
+                      <CheckCircle2 className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                       <span>{area}</span>
                     </li>
                   ))}
@@ -120,15 +120,15 @@ export const DoctorDetailPage: React.FC = () => {
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div className="rounded-[12px] bg-[#F5F9FE] p-6">
-                  <h3 className="text-lg font-bold text-[#213245]">Treatment Philosophy</h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#59616B]">
+                <div className="rounded-[12px] bg-[#FEF7F7] p-6">
+                  <h3 className="text-lg font-bold text-[#2B2A2E]">Treatment Philosophy</h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#555459]">
                     {doctor.clinicalApproach}
                   </p>
                 </div>
-                <div className="rounded-[12px] bg-[#F5F9FE] p-6">
-                  <h3 className="text-lg font-bold text-[#213245]">Academic &amp; Research Role</h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#59616B]">
+                <div className="rounded-[12px] bg-[#FEF7F7] p-6">
+                  <h3 className="text-lg font-bold text-[#2B2A2E]">Academic &amp; Research Role</h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#555459]">
                     {doctor.academicRole}
                   </p>
                 </div>

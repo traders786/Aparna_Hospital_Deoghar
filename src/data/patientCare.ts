@@ -243,7 +243,7 @@ export const TESTIMONIALS: (TestimonialItem & { timeAgo?: string; avatarBg?: str
       'Dr. Bina Kumari and the nursing staff took wonderful care of me throughout my pregnancy and delivery. The labour room and private room were very clean, and the billing was transparent and affordable.',
     doctorName: 'Dr. Bina Kumari',
     timeAgo: '2 weeks ago',
-    avatarBg: '#025EC1',
+    avatarBg: '#C41E2E',
   },
   {
     id: 't2',
@@ -279,7 +279,7 @@ export const TESTIMONIALS: (TestimonialItem & { timeAgo?: string; avatarBg?: str
       'Having a former senior doctor from MAMC & Lok Nayak Hospital right here in Deoghar is a blessing. Dr. Vijay Kumar’s surgical skill and the hospital’s lift and room facilities were excellent.',
     doctorName: 'Dr. Vijay Kumar',
     timeAgo: '3 months ago',
-    avatarBg: '#025EC1',
+    avatarBg: '#C41E2E',
   },
 ];
 

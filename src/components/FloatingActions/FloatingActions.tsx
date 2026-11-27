@@ -33,7 +33,7 @@ export const FloatingActions: React.FC = () => {
       {/* Fixed Left Vertical Social Rail ("Follow us" + 5 brand icons, matches live site) */}
       <aside
         aria-label="Follow Aparna Multi Speciality Hospital on social media"
-        className="hidden md:flex fixed left-2.5 xl:left-3.5 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-2.5 bg-white/85 backdrop-blur-sm border border-black/[0.06] rounded-full px-1.5 py-3 shadow-[0_6px_22px_rgba(33,50,69,0.08)]"
+        className="hidden md:flex fixed left-2.5 xl:left-3.5 top-1/2 -translate-y-1/2 z-40 flex-col items-center gap-2.5 bg-white/85 backdrop-blur-sm border border-black/[0.06] rounded-full px-1.5 py-3 shadow-[0_6px_22px_rgba(43,42,46,0.08)]"
       >
         <a
           href={CLINIC_INFO.socialLinks.linkedin}
@@ -86,8 +86,8 @@ export const FloatingActions: React.FC = () => {
           <Instagram className="w-3.5 h-3.5" />
         </a>
 
-        <span className="w-3.5 h-px bg-[#213245]/20 my-0.5" aria-hidden="true" />
-        <span className="text-[11px] font-semibold tracking-wide text-[#213245] back-to-top-text-vertical select-none py-0.5">
+        <span className="w-3.5 h-px bg-[#2B2A2E]/20 my-0.5" aria-hidden="true" />
+        <span className="text-[11px] font-semibold tracking-wide text-[#2B2A2E] back-to-top-text-vertical select-none py-0.5">
           Follow us
         </span>
       </aside>
@@ -107,7 +107,7 @@ export const FloatingActions: React.FC = () => {
           aria-label="Scroll back to top"
           className="group flex flex-col items-center gap-3 cursor-pointer"
         >
-          <span className="relative inline-flex items-center justify-center w-[35px] h-[35px] rounded-full bg-[#025EC1] text-white overflow-hidden shadow-md">
+          <span className="relative inline-flex items-center justify-center w-[35px] h-[35px] rounded-full bg-[#C41E2E] text-white overflow-hidden shadow-md">
             <ArrowUp
               className="w-4 h-4 transition-transform duration-300 group-hover:-translate-y-8"
               strokeWidth={2.2}
@@ -117,7 +117,7 @@ export const FloatingActions: React.FC = () => {
               strokeWidth={2.2}
             />
           </span>
-          <span className="hidden md:inline-block text-sm font-semibold text-[#213245] back-to-top-text-vertical select-none">
+          <span className="hidden md:inline-block text-sm font-semibold text-[#2B2A2E] back-to-top-text-vertical select-none">
             Scroll Top
           </span>
         </button>

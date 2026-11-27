@@ -32,24 +32,24 @@ export const PatientRightsPage: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {PATIENT_RIGHTS.map((right) => (
                 <div key={right.title} className="card-surface p-7 flex items-start gap-4">
-                  <ShieldCheck className="w-6 h-6 text-[#025EC1] shrink-0 mt-1" aria-hidden="true" />
+                  <ShieldCheck className="w-6 h-6 text-[#C41E2E] shrink-0 mt-1" aria-hidden="true" />
                   <div>
-                    <h3 className="text-lg font-bold text-[#213245]">{right.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#59616B]">{right.detail}</p>
+                    <h3 className="text-lg font-bold text-[#2B2A2E]">{right.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[#555459]">{right.detail}</p>
                   </div>
                 </div>
               ))}
             </div>
           </div>
 
-          <div className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/12 p-8">
-            <h2 className="text-2xl font-bold text-[#213245] mb-5">
+          <div className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/12 p-8">
+            <h2 className="text-2xl font-bold text-[#2B2A2E] mb-5">
               Patient &amp; Attendant Responsibilities
             </h2>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {PATIENT_RESPONSIBILITIES.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-[15px] text-[#213245] font-medium">
-                  <CheckCircle2 className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                <li key={item} className="flex items-start gap-3 text-[15px] text-[#2B2A2E] font-medium">
+                  <CheckCircle2 className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}

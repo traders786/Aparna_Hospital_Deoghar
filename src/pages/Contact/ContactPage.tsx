@@ -42,28 +42,28 @@ export const ContactPage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Contact Info Column */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="rounded-[12px] bg-[#F5F9FE] border border-[#025EC1]/12 p-7 space-y-5">
-                <h2 className="text-2xl font-bold text-[#213245]">Our Consultation Centers</h2>
+              <div className="rounded-[12px] bg-[#FEF7F7] border border-[#C41E2E]/12 p-7 space-y-5">
+                <h2 className="text-2xl font-bold text-[#2B2A2E]">Our Consultation Centers</h2>
 
                 {CLINIC_INFO.centers.map((center) => (
                   <div
                     key={center.name}
                     className="rounded-[10px] bg-white border border-black/[0.06] p-4 space-y-2"
                   >
-                    <p className="text-base font-bold text-[#213245]">{center.name}</p>
-                    <div className="flex items-start gap-2.5 text-sm text-[#59616B]">
-                      <MapPin className="w-4 h-4 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                    <p className="text-base font-bold text-[#2B2A2E]">{center.name}</p>
+                    <div className="flex items-start gap-2.5 text-sm text-[#555459]">
+                      <MapPin className="w-4 h-4 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                       <span>{center.address}</span>
                     </div>
-                    <div className="flex items-center gap-2.5 text-sm text-[#59616B]">
-                      <Clock className="w-4 h-4 text-[#025EC1] shrink-0" aria-hidden="true" />
+                    <div className="flex items-center gap-2.5 text-sm text-[#555459]">
+                      <Clock className="w-4 h-4 text-[#C41E2E] shrink-0" aria-hidden="true" />
                       <span className="tabular-nums">{center.timings}</span>
                     </div>
                     <div className="flex items-center gap-2.5 text-sm">
-                      <Phone className="w-4 h-4 text-[#025EC1] shrink-0" aria-hidden="true" />
+                      <Phone className="w-4 h-4 text-[#C41E2E] shrink-0" aria-hidden="true" />
                       <a
                         href={center.phoneHref}
-                        className="font-semibold text-[#025EC1] hover:underline tabular-nums"
+                        className="font-semibold text-[#C41E2E] hover:underline tabular-nums"
                       >
                         {center.phone}
                       </a>
@@ -72,16 +72,16 @@ export const ContactPage: React.FC = () => {
                 ))}
 
                 <div className="flex items-start gap-3.5 min-w-0">
-                  <Mail className="w-5 h-5 text-[#025EC1] shrink-0 mt-1" aria-hidden="true" />
+                  <Mail className="w-5 h-5 text-[#C41E2E] shrink-0 mt-1" aria-hidden="true" />
                   <div className="min-w-0">
-                    <p className="text-sm font-bold text-[#213245]">Email Address</p>
+                    <p className="text-sm font-bold text-[#2B2A2E]">Email Address</p>
                     <a
                       href={`mailto:${CLINIC_INFO.email}`}
-                      className="text-sm font-semibold text-[#025EC1] hover:underline break-all"
+                      className="text-sm font-semibold text-[#C41E2E] hover:underline break-all"
                     >
                       {CLINIC_INFO.email}
                     </a>
-                    <p className="text-xs font-semibold text-[#025EC1] mt-1">
+                    <p className="text-xs font-semibold text-[#C41E2E] mt-1">
                       {CLINIC_INFO.emergencyNote}
                     </p>
                   </div>
@@ -103,7 +103,7 @@ export const ContactPage: React.FC = () => {
 
               {/* Social Links Card */}
               <div className="card-surface p-6">
-                <h3 className="text-base font-bold text-[#213245] mb-3">Follow Aparna Multi Speciality Hospital</h3>
+                <h3 className="text-base font-bold text-[#2B2A2E] mb-3">Follow Aparna Multi Speciality Hospital</h3>
                 <div className="flex items-center gap-3">
                   <a
                     href={CLINIC_INFO.socialLinks.facebook}
@@ -148,7 +148,7 @@ export const ContactPage: React.FC = () => {
             {/* Contact Form Column */}
             <div className="lg:col-span-7">
               <div className="card-surface p-7 sm:p-9">
-                <h2 className="text-2xl font-bold text-[#213245]">Send Us a Message</h2>
+                <h2 className="text-2xl font-bold text-[#2B2A2E]">Send Us a Message</h2>
                 <p className="body-copy mt-2 mb-6">
                   Have a question about consultations, diagnostic imaging, or TPA insurance? Our patient support team responds within one working day.
                 </p>
@@ -158,13 +158,13 @@ export const ContactPage: React.FC = () => {
           </div>
 
           {/* Location Map Embed */}
-          <div className="mt-14 rounded-[12px] overflow-hidden border border-black/10 shadow-[0_2px_12px_rgba(33,50,69,0.08)] bg-[#F5F9FE]">
+          <div className="mt-14 rounded-[12px] overflow-hidden border border-black/10 shadow-[0_2px_12px_rgba(43,42,46,0.08)] bg-[#FEF7F7]">
             <div className="px-6 py-4 bg-white border-b border-black/8 flex flex-wrap items-center justify-between gap-4">
               <div>
-                <h3 className="text-lg font-bold text-[#213245]">
+                <h3 className="text-lg font-bold text-[#2B2A2E]">
                   Hospital Location — Near Bajla Chowk, Deoghar
                 </h3>
-                <p className="text-xs text-[#59616B]">
+                <p className="text-xs text-[#555459]">
                   {CLINIC_INFO.fullAddress} · Phone: {CLINIC_INFO.phone} / {CLINIC_INFO.secondaryPhone}
                 </p>
               </div>
@@ -172,7 +172,7 @@ export const ContactPage: React.FC = () => {
                 href="https://maps.google.com/?q=Bajla+Chowk+Deoghar+Jharkhand+814112"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm font-bold text-[#025EC1] hover:underline"
+                className="text-sm font-bold text-[#C41E2E] hover:underline"
               >
                 Open in Google Maps
               </a>

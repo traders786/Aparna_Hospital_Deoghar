@@ -1,4 +1,4 @@
-﻿import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Search } from 'lucide-react';
 import { useDocumentMeta } from '../../hooks/useDocumentMeta';
@@ -44,7 +44,7 @@ export const BlogListPage: React.FC = () => {
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-10 pb-6 border-b border-black/8">
             <div className="relative w-full lg:max-w-sm">
               <Search
-                className="w-4 h-4 text-[#59616B] absolute left-3.5 top-1/2 -translate-y-1/2"
+                className="w-4 h-4 text-[#555459] absolute left-3.5 top-1/2 -translate-y-1/2"
                 aria-hidden="true"
               />
               <input
@@ -53,7 +53,7 @@ export const BlogListPage: React.FC = () => {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search health topics or doctor..."
                 aria-label="Search articles"
-                className="w-full rounded-[50px] border border-[#D1D8E0] bg-white pl-10 pr-4 py-2.5 text-sm text-[#213245] focus:outline-none focus:border-[#025EC1]"
+                className="w-full rounded-[50px] border border-[#E2D6D7] bg-white pl-10 pr-4 py-2.5 text-sm text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
               />
             </div>
 
@@ -66,8 +66,8 @@ export const BlogListPage: React.FC = () => {
                   aria-selected={category === cat}
                   onClick={() => setCategory(cat)}
                   className={`px-4 py-2 rounded-[50px] text-xs sm:text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${category === cat
-                      ? 'bg-[#025EC1] text-white'
-                      : 'bg-[#F5F9FE] text-[#213245] hover:bg-[#EAF2FD]'
+                      ? 'bg-[#C41E2E] text-white'
+                      : 'bg-[#FEF7F7] text-[#2B2A2E] hover:bg-[#EAF2FD]'
                     }`}
                 >
                   {cat}
@@ -77,15 +77,15 @@ export const BlogListPage: React.FC = () => {
           </div>
 
           {filteredPosts.length === 0 ? (
-            <div className="rounded-[12px] bg-[#F5F9FE] p-10 text-center">
-              <p className="font-bold text-[#213245]">No articles match your filter.</p>
+            <div className="rounded-[12px] bg-[#FEF7F7] p-10 text-center">
+              <p className="font-bold text-[#2B2A2E]">No articles match your filter.</p>
               <button
                 type="button"
                 onClick={() => {
                   setCategory('All Insights');
                   setQuery('');
                 }}
-                className="mt-3 text-sm font-bold text-[#025EC1] hover:underline cursor-pointer"
+                className="mt-3 text-sm font-bold text-[#C41E2E] hover:underline cursor-pointer"
               >
                 Reset filters
               </button>
@@ -94,7 +94,7 @@ export const BlogListPage: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {filteredPosts.map((post) => (
                 <article key={post.slug} className="card-surface overflow-hidden flex flex-col h-full">
-                  <div className="aspect-[16/10] w-full overflow-hidden bg-[#F5F9FE]">
+                  <div className="aspect-[16/10] w-full overflow-hidden bg-[#FEF7F7]">
                     <SafeImage
                       src={post.image}
                       alt={post.title}
@@ -102,11 +102,11 @@ export const BlogListPage: React.FC = () => {
                     />
                   </div>
                   <div className="p-6 sm:p-7 flex flex-col flex-1">
-                    <p className="text-xs font-semibold text-[#025EC1]">
+                    <p className="text-xs font-semibold text-[#C41E2E]">
                       {post.category} · {post.publishedAt} · {post.readTime}
                     </p>
-                    <h2 className="mt-2 text-2xl font-bold text-[#213245] leading-snug">
-                      <Link to={`/blog/${post.slug}`} className="hover:text-[#025EC1] transition-colors">
+                    <h2 className="mt-2 text-2xl font-bold text-[#2B2A2E] leading-snug">
+                      <Link to={`/blog/${post.slug}`} className="hover:text-[#C41E2E] transition-colors">
                         {post.title}
                       </Link>
                     </h2>
@@ -114,13 +114,13 @@ export const BlogListPage: React.FC = () => {
                     <div className="mt-5 pt-4 border-t border-black/8 flex flex-wrap items-center justify-between gap-3">
                       <Link
                         to={`/doctors/${post.authorSlug}`}
-                        className="text-sm font-semibold text-[#213245] hover:text-[#025EC1]"
+                        className="text-sm font-semibold text-[#2B2A2E] hover:text-[#C41E2E]"
                       >
                         By {post.authorName}
                       </Link>
                       <Link
                         to={`/blog/${post.slug}`}
-                        className="inline-flex items-center gap-1.5 text-sm font-bold text-[#025EC1] hover:underline whitespace-nowrap shrink-0"
+                        className="inline-flex items-center gap-1.5 text-sm font-bold text-[#C41E2E] hover:underline whitespace-nowrap shrink-0"
                       >
                         <span>Read More</span>
                         <ArrowRight className="w-4 h-4" aria-hidden="true" />

@@ -125,14 +125,14 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
 
   if (result) {
     return (
-      <div className="rounded-[12px] border border-[#025EC1]/20 bg-[#F5F9FE] p-6 sm:p-8">
+      <div className="rounded-[12px] border border-[#C41E2E]/20 bg-[#FEF7F7] p-6 sm:p-8">
         <div className="flex items-start gap-3">
-          <CheckCircle2 className="w-7 h-7 text-[#025EC1] shrink-0" aria-hidden="true" />
+          <CheckCircle2 className="w-7 h-7 text-[#C41E2E] shrink-0" aria-hidden="true" />
           <div>
-            <h3 className="text-xl font-bold text-[#213245]">Application Submitted</h3>
-            <p className="mt-2 text-sm sm:text-base text-[#59616B]">{result.message}</p>
-            <p className="mt-3 text-sm font-semibold text-[#213245]">
-              Application ID: <span className="text-[#025EC1] tabular-nums">{result.referenceId}</span>
+            <h3 className="text-xl font-bold text-[#2B2A2E]">Application Submitted</h3>
+            <p className="mt-2 text-sm sm:text-base text-[#555459]">{result.message}</p>
+            <p className="mt-3 text-sm font-semibold text-[#2B2A2E]">
+              Application ID: <span className="text-[#C41E2E] tabular-nums">{result.referenceId}</span>
             </p>
             <button
               type="button"
@@ -140,7 +140,7 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
                 setResult(null);
                 setResumeFile(null);
               }}
-              className="mt-4 text-sm font-semibold text-[#025EC1] hover:underline cursor-pointer"
+              className="mt-4 text-sm font-semibold text-[#C41E2E] hover:underline cursor-pointer"
             >
               Submit another application
             </button>
@@ -154,7 +154,7 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
     <form onSubmit={handleSubmit} noValidate className="space-y-4">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label htmlFor="career-name" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="career-name" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Full Name <span className="text-red-600">*</span>
           </label>
           <input
@@ -163,13 +163,13 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
             placeholder="Dr. / Candidate Full Name"
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
           {errors.fullName && <p className="mt-1 text-xs text-red-600 font-medium">{errors.fullName}</p>}
         </div>
 
         <div>
-          <label htmlFor="career-email" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="career-email" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Email Address <span className="text-red-600">*</span>
           </label>
           <input
@@ -178,13 +178,13 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="candidate@example.com"
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
           {errors.email && <p className="mt-1 text-xs text-red-600 font-medium">{errors.email}</p>}
         </div>
 
         <div>
-          <label htmlFor="career-phone" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="career-phone" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Phone Number <span className="text-red-600">*</span>
           </label>
           <input
@@ -193,20 +193,20 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 98765 43210"
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
           {errors.phone && <p className="mt-1 text-xs text-red-600 font-medium">{errors.phone}</p>}
         </div>
 
         <div>
-          <label htmlFor="career-role" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="career-role" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             {track === 'fellowship' ? 'Fellowship Program' : 'Position Applied For'} <span className="text-red-600">*</span>
           </label>
           <select
             id="career-role"
             value={roleOrProgram}
             onChange={(e) => setRoleOrProgram(e.target.value)}
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           >
             {options.map((opt) => (
               <option key={opt} value={opt}>
@@ -220,7 +220,7 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
         </div>
 
         <div>
-          <label htmlFor="career-qual" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="career-qual" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Highest Qualification / Medical Degree <span className="text-red-600">*</span>
           </label>
           <input
@@ -229,7 +229,7 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
             value={qualification}
             onChange={(e) => setQualification(e.target.value)}
             placeholder={track === 'fellowship' ? 'e.g. MS Orthopaedics / MCh Neurosurgery' : 'e.g. MPT Ortho / B.Sc Nursing'}
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
           {errors.qualification && (
             <p className="mt-1 text-xs text-red-600 font-medium">{errors.qualification}</p>
@@ -237,7 +237,7 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
         </div>
 
         <div>
-          <label htmlFor="career-exp" className="block text-sm font-semibold text-[#213245] mb-1.5">
+          <label htmlFor="career-exp" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
             Years of Clinical / Relevant Experience
           </label>
           <input
@@ -246,33 +246,33 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
             value={experienceYears}
             onChange={(e) => setExperienceYears(e.target.value)}
             placeholder="e.g. 3 years"
-            className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+            className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
           />
         </div>
       </div>
 
       {/* Resume Upload */}
       <div>
-        <label htmlFor="career-resume" className="block text-sm font-semibold text-[#213245] mb-1.5">
+        <label htmlFor="career-resume" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
           Upload CV / Resume (PDF, DOC, DOCX — max 5 MB) <span className="text-red-600">*</span>
         </label>
         <label
           htmlFor="career-resume"
-          className="flex items-center justify-between gap-4 rounded-lg border border-dashed border-[#025EC1]/40 bg-[#F5F9FE] px-4 py-4 cursor-pointer hover:bg-[#EAF2FD] transition-colors"
+          className="flex items-center justify-between gap-4 rounded-lg border border-dashed border-[#C41E2E]/40 bg-[#FEF7F7] px-4 py-4 cursor-pointer hover:bg-[#EAF2FD] transition-colors"
         >
           <div className="flex items-center gap-3 min-w-0">
             {resumeFile ? (
-              <FileText className="w-5 h-5 text-[#025EC1] shrink-0" aria-hidden="true" />
+              <FileText className="w-5 h-5 text-[#C41E2E] shrink-0" aria-hidden="true" />
             ) : (
-              <Upload className="w-5 h-5 text-[#025EC1] shrink-0" aria-hidden="true" />
+              <Upload className="w-5 h-5 text-[#C41E2E] shrink-0" aria-hidden="true" />
             )}
-            <span className="text-sm font-medium text-[#213245] truncate">
+            <span className="text-sm font-medium text-[#2B2A2E] truncate">
               {resumeFile
                 ? `${resumeFile.name} (${(resumeFile.size / 1024).toFixed(0)} KB)`
                 : 'Choose CV / Resume file from your device'}
             </span>
           </div>
-          <span className="text-xs font-semibold text-[#025EC1] shrink-0">Browse File</span>
+          <span className="text-xs font-semibold text-[#C41E2E] shrink-0">Browse File</span>
           <input
             id="career-resume"
             type="file"
@@ -285,7 +285,7 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
       </div>
 
       <div>
-        <label htmlFor="career-note" className="block text-sm font-semibold text-[#213245] mb-1.5">
+        <label htmlFor="career-note" className="block text-sm font-semibold text-[#2B2A2E] mb-1.5">
           Statement of Purpose / Additional Note
         </label>
         <textarea
@@ -294,7 +294,7 @@ export const CareerApplicationForm: React.FC<CareerApplicationFormProps> = ({
           value={coverNote}
           onChange={(e) => setCoverNote(e.target.value)}
           placeholder="Share clinical interests, publications, or preferred joining timeline..."
-          className="w-full rounded-lg border border-[#D1D8E0] bg-white px-4 py-2.5 text-[15px] text-[#213245] focus:outline-none focus:border-[#025EC1]"
+          className="w-full rounded-lg border border-[#E2D6D7] bg-white px-4 py-2.5 text-[15px] text-[#2B2A2E] focus:outline-none focus:border-[#C41E2E]"
         />
       </div>
 

@@ -58,11 +58,11 @@ export const InternationalPatientsPage: React.FC = () => {
               const Icon = item.icon;
               return (
                 <div key={item.title} className="card-surface p-6 h-full flex flex-col">
-                  <div className="w-11 h-11 rounded-[12px] bg-[#F5F9FE] text-[#025EC1] flex items-center justify-center mb-4">
+                  <div className="w-11 h-11 rounded-[12px] bg-[#FEF7F7] text-[#C41E2E] flex items-center justify-center mb-4">
                     <Icon className="w-6 h-6" aria-hidden="true" />
                   </div>
-                  <h2 className="text-lg font-bold text-[#213245]">{item.title}</h2>
-                  <p className="mt-2 text-sm leading-relaxed text-[#59616B]">{item.detail}</p>
+                  <h2 className="text-lg font-bold text-[#2B2A2E]">{item.title}</h2>
+                  <p className="mt-2 text-sm leading-relaxed text-[#555459]">{item.detail}</p>
                 </div>
               );
             })}
@@ -70,7 +70,7 @@ export const InternationalPatientsPage: React.FC = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-5 space-y-5">
-              <div className="inline-flex items-center gap-2 text-sm font-bold text-[#025EC1]">
+              <div className="inline-flex items-center gap-2 text-sm font-bold text-[#C41E2E]">
                 <Globe className="w-4 h-4" aria-hidden="true" />
                 <span>Regional Patient Desk</span>
               </div>
@@ -80,9 +80,9 @@ export const InternationalPatientsPage: React.FC = () => {
               <p className="body-copy">
                 Families visit our hospital near Bajla Chowk, Deoghar from across Jharkhand and Bihar for safe normal &amp; cesarean deliveries, obstetrics &amp; gynaecology, general surgery, urology, and minimally invasive laparoscopic surgery.
               </p>
-              <div className="rounded-[12px] bg-[#F5F9FE] p-6 border border-[#025EC1]/12 space-y-2.5 text-sm text-[#213245]">
+              <div className="rounded-[12px] bg-[#FEF7F7] p-6 border border-[#C41E2E]/12 space-y-2.5 text-sm text-[#2B2A2E]">
                 <p className="font-bold">What to Bring for Your Consultation:</p>
-                <ul className="list-disc pl-5 space-y-1 text-[#59616B]">
+                <ul className="list-disc pl-5 space-y-1 text-[#555459]">
                   <li>Previous ultrasound, X-ray, CT, or blood test reports</li>
                   <li>Current prescriptions or antenatal/maternity records</li>
                   <li>Government Photo ID for inpatient admission</li>
@@ -92,7 +92,7 @@ export const InternationalPatientsPage: React.FC = () => {
 
             <div className="lg:col-span-7">
               <div className="card-surface p-7 sm:p-9">
-                <h3 className="text-2xl font-bold text-[#213245] mb-2">
+                <h3 className="text-2xl font-bold text-[#2B2A2E] mb-2">
                   International Patient Inquiry &amp; Tele-Review
                 </h3>
                 <p className="body-copy mb-6">

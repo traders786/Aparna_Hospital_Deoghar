@@ -32,7 +32,7 @@ export const HospitalOverviewPage: React.FC = () => {
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
             <div className="lg:col-span-6">
-              <div className="rounded-[12px] overflow-hidden shadow-[0_2px_12px_rgba(33,50,69,0.08)] h-full min-h-[320px]">
+              <div className="rounded-[12px] overflow-hidden shadow-[0_2px_12px_rgba(43,42,46,0.08)] h-full min-h-[320px]">
                 <SafeImage
                   src={CLINIC_IMAGES.heroClinic}
                   alt="Aparna Multi Speciality Hospital in Deoghar, Jharkhand"
@@ -50,17 +50,17 @@ export const HospitalOverviewPage: React.FC = () => {
               <p className="body-copy">
                 Led by <strong>Dr. Vijay Kumar</strong> (M.B.B.S, M.S, FMAS, FIAGES — Former senior doctor, Maulana Azad Medical College and Lok Nayak Hospital, New Delhi) and <strong>Dr. Bina Kumari</strong> (M.B.B.S, DGO — Gynecologist and Obstetrician), our team is committed to quality healthcare at an affordable cost.
               </p>
-              <ul className="space-y-2.5 pt-2 text-[15px] font-semibold text-[#213245]">
+              <ul className="space-y-2.5 pt-2 text-[15px] font-semibold text-[#2B2A2E]">
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <CheckCircle2 className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <span>24×7 Emergency Services, Dedicated Labour Room &amp; 24-Hour In-House Medicine</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <CheckCircle2 className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <span>Modular OT for General Surgery, Laparoscopic Surgery, LSCS &amp; Gynaecology</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="w-5 h-5 text-[#025EC1] shrink-0 mt-0.5" aria-hidden="true" />
+                  <CheckCircle2 className="w-5 h-5 text-[#C41E2E] shrink-0 mt-0.5" aria-hidden="true" />
                   <span>Lift Facility, RO Drinking Water, Parking, AC/Non-AC Private Rooms &amp; Clean General Ward</span>
                 </li>
               </ul>
@@ -75,9 +75,9 @@ export const HospitalOverviewPage: React.FC = () => {
 
           <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {CLINICAL_MILESTONES.map((m) => (
-              <div key={m.label} className="rounded-[12px] bg-[#F5F9FE] p-6 border border-[#025EC1]/12">
-                <p className="text-3xl font-extrabold text-[#025EC1] tabular-nums">{m.value}</p>
-                <p className="mt-2 text-sm font-bold text-[#213245]">{m.label}</p>
+              <div key={m.label} className="rounded-[12px] bg-[#FEF7F7] p-6 border border-[#C41E2E]/12">
+                <p className="text-3xl font-extrabold text-[#C41E2E] tabular-nums">{m.value}</p>
+                <p className="mt-2 text-sm font-bold text-[#2B2A2E]">{m.label}</p>
               </div>
             ))}
           </div>
@@ -92,10 +92,10 @@ export const HospitalOverviewPage: React.FC = () => {
               <Link
                 key={navCard.to}
                 to={navCard.to}
-                className="card-surface p-5 flex items-center justify-between gap-3 font-bold text-[#213245] hover:text-[#025EC1]"
+                className="card-surface p-5 flex items-center justify-between gap-3 font-bold text-[#2B2A2E] hover:text-[#C41E2E]"
               >
                 <span>{navCard.title}</span>
-                <ArrowRight className="w-4 h-4 text-[#025EC1] shrink-0" aria-hidden="true" />
+                <ArrowRight className="w-4 h-4 text-[#C41E2E] shrink-0" aria-hidden="true" />
               </Link>
             ))}
           </div>

@@ -50,8 +50,8 @@ export const TreatmentsDirectoryPage: React.FC = () => {
                 onClick={() => setCategory(cat)}
                 className={`px-4 py-2 rounded-[50px] text-xs sm:text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
                   category === cat
-                    ? 'bg-[#025EC1] text-white'
-                    : 'bg-[#F5F9FE] text-[#213245] hover:bg-[#EAF2FD]'
+                    ? 'bg-[#C41E2E] text-white'
+                    : 'bg-[#FEF7F7] text-[#2B2A2E] hover:bg-[#EAF2FD]'
                 }`}
               >
                 {cat}
@@ -62,7 +62,7 @@ export const TreatmentsDirectoryPage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
             {filtered.map((item) => (
               <article key={item.slug} className="card-surface overflow-hidden flex flex-col h-full">
-                <div className="aspect-[4/3] w-full overflow-hidden bg-[#F5F9FE]">
+                <div className="aspect-[4/3] w-full overflow-hidden bg-[#FEF7F7]">
                   <SafeImage
                     src={item.image}
                     alt={item.title}
@@ -70,18 +70,18 @@ export const TreatmentsDirectoryPage: React.FC = () => {
                   />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
-                  <p className="text-xs font-bold text-[#025EC1]">{item.category}</p>
-                  <h2 className="mt-1.5 text-xl font-bold text-[#213245]">
-                    <Link to={`/treatments/${item.slug}`} className="hover:text-[#025EC1] transition-colors">
+                  <p className="text-xs font-bold text-[#C41E2E]">{item.category}</p>
+                  <h2 className="mt-1.5 text-xl font-bold text-[#2B2A2E]">
+                    <Link to={`/treatments/${item.slug}`} className="hover:text-[#C41E2E] transition-colors">
                       {item.title}
                     </Link>
                   </h2>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#59616B] flex-1">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#555459] flex-1">
                     {item.heroSubtitle}
                   </p>
                   <Link
                     to={`/treatments/${item.slug}`}
-                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#025EC1] hover:underline"
+                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#C41E2E] hover:underline"
                   >
                     <span>Explore Treatment Details</span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
