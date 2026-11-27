@@ -258,11 +258,11 @@ export const HomePage: React.FC = () => {
               {/* Left Column: Artwork + Clean Space + 2 Compact Cards (Slides in from Left to Right) */}
               <div className="lg:col-span-6 flex flex-col justify-between">
                 <Reveal direction="left" delay={0.15} duration={0.85} className="h-full flex flex-col justify-between">
-                  {/* Krishna & Kubja Healing Classical Artwork */}
+                  {/* Baba Baidyanath Dham (Babadham Mandir), Deoghar */}
                   <div className="rounded-[18px] overflow-hidden bg-[#FDF2F3] shadow-[0_2px_12px_rgba(43,42,46,0.05)] aspect-[16/10] w-full">
                     <SafeImage
                       src={CLINIC_IMAGES.heritageHealing}
-                      alt="Classical heritage painting depicting Lord Krishna performing gentle spine deformity correction on Kubja in Mathura"
+                      alt="Baba Baidyanath Dham (Babadham Mandir) in Deoghar, Jharkhand"
                       className="w-full h-full object-cover object-center"
                     />
                   </div>
